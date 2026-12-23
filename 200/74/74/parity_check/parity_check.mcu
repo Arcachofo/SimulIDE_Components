@@ -1,0 +1,8 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="parity_check" core="scripted" script="parity_check.as" >
+    
+    <ioport name="PORTI" pins="16" />
+    <ioport name="PORTO" pins="Even,Odd" />
+    
+</iou>

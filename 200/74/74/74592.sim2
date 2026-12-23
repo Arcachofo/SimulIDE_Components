@@ -1,0 +1,87 @@
+<circuit version="2.0.0-" rev="260313" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Package" CircId="Package-549" mainComp="false" Show_id="true" Show_Val="false" Pos="-400,-196" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="0.499293,-14.0085" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="None" Width="4" Height="9" Name="74592" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ebf0ff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=D1; label=D1&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=D2; label=D2&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=D3; label=D3&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=D4; label=D4&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=D5; label=D5&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=D6; label=D6&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=D7; label=D7&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=64; angle=0; length=8; space=0; id=!RCO; label=!Rco&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=!Rst; label=!Rst&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=CCK; label=CCk&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=!CkEn; label=!CkE&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=RCK; label=RCk&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=!LD; label=!LD&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=D0; label=D0&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=Vcc; label=Vcc&#xa;" />
+
+<item itemtype="Package" CircId="Package-550" mainComp="false" Show_id="true" Show_Val="false" Pos="-396,-100" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-11.4837,-15.0071" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="None" Width="4" Height="15" Name="74592" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ebf0ff" Border="false" Pins="Pin; type=; xpos=-8; ypos=88; angle=180; length=8; space=0; id=CCK; label=>CCk&#xa;Pin; type=; xpos=-8; ypos=72; angle=180; length=8; space=0; id=RCK; label=>RCk&#xa;Pin; type=inv; xpos=-8; ypos=96; angle=180; length=8; space=0; id=!CkEn; label=CkE&#xa;Pin; type=inv; xpos=-8; ypos=112; angle=180; length=8; space=0; id=!Rst; label=Rst&#xa;Pin; type=inv; xpos=-8; ypos=104; angle=180; length=8; space=0; id=!LD; label=LD&#xa;Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=D0; label=D0&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=D1; label=D1&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=D2; label=D2&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=D3; label=D3&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=D4; label=D4&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=D5; label=D5&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=D6; label=D6&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=D7; label=D7&#xa;Pin; type=inv; xpos=40; ypos=8; angle=0; length=8; space=0; id=!RCO; label=RCO&#xa;" />
+
+<item itemtype="Tunnel" CircId="Tunnel-172" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,-68" rotation="0" hflip="1" vflip="1" label="Tunnel-172" idLabPos="-102,-8" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!Rst" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-171" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,-84" rotation="0" hflip="1" vflip="1" label="Tunnel-171" idLabPos="-104,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!LD" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-170" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-148" rotation="0" hflip="1" vflip="1" label="Tunnel-170" idLabPos="-88,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-169" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-84" rotation="0" hflip="1" vflip="1" label="Tunnel-169" idLabPos="-94,-4" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="RCK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-165" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-52" rotation="0" hflip="1" vflip="1" label="Tunnel-165" idLabPos="-107,-8" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!CkEn" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-158" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-140" rotation="0" hflip="1" vflip="1" label="Tunnel-158" idLabPos="-80,-6" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-149" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-124" rotation="0" hflip="1" vflip="1" label="Tunnel-149" idLabPos="-81,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-147" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-132" rotation="0" hflip="1" vflip="1" label="Tunnel-147" idLabPos="-81,-7" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-140" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-92" rotation="0" hflip="1" vflip="1" label="Tunnel-140" idLabPos="-83,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D7" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-127" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-108" rotation="0" hflip="1" vflip="1" label="Tunnel-127" idLabPos="-80,-7" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D5" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-125" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-100" rotation="0" hflip="1" vflip="1" label="Tunnel-125" idLabPos="-84,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D6" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-118" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-116" rotation="0" hflip="1" vflip="1" label="Tunnel-118" idLabPos="-82,-7" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="D4" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-62" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-60" rotation="0" hflip="1" vflip="1" label="Tunnel-62" idLabPos="-96,-8" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="CCK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-58" mainComp="false" Show_id="false" Show_Val="false" Pos="-136,-76" rotation="0" hflip="-1" vflip="1" label="Tunnel-58" idLabPos="-88.3597,-5.34957" labelrot="0" valLabPos="16,0" valLabRot="45" Name="!RCO" IsBus="false" />
+
+<item itemtype="BinCounter" CircId="BinCounter-552" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-124" rotation="0" hflip="1" vflip="1" label="BinCounter-552" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_dir,Pin_rst,Pin_ldp,Pin_rco," Bits="8 _bits" Max_Value="255" Parallel_input="true" RCO="true" Bidir="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="LatchD" CircId="LatchD-553" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-116" rotation="0" hflip="1" vflip="1" label="LatchD-553" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_outEnable," Channels="8 _bits" Trigger="Clock" UseRS="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" Tristate="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-554" mainComp="false" Show_id="false" Show_Val="false" Pos="-268,-56" rotation="0" hflip="1" vflip="1" label="And Gate-554" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Tunnel-58-pin" endpinid="BinCounter-552-Pin_rco" pointList="-136,-76,-144,-76" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Tunnel-172-pin" endpinid="BinCounter-552-Pin_rst" pointList="-200,-68,-192,-68" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Tunnel-171-pin" endpinid="BinCounter-552-Pin_ldp" pointList="-200,-84,-192,-84" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="LatchD-553-out0" endpinid="BinCounter-552-in10" pointList="-236,-148,-192,-148" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="LatchD-553-out1" endpinid="BinCounter-552-in11" pointList="-236,-140,-192,-140" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="LatchD-553-out2" endpinid="BinCounter-552-in12" pointList="-236,-132,-192,-132" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="LatchD-553-out3" endpinid="BinCounter-552-in13" pointList="-236,-124,-192,-124" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="LatchD-553-out4" endpinid="BinCounter-552-in14" pointList="-236,-116,-192,-116" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="LatchD-553-out5" endpinid="BinCounter-552-in15" pointList="-236,-108,-192,-108" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="LatchD-553-out6" endpinid="BinCounter-552-in16" pointList="-236,-100,-192,-100" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="LatchD-553-out7" endpinid="BinCounter-552-in17" pointList="-236,-92,-192,-92" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="Tunnel-118-pin" endpinid="LatchD-553-in4" pointList="-292,-116,-284,-116" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Tunnel-127-pin" endpinid="LatchD-553-in5" pointList="-292,-108,-284,-108" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Tunnel-147-pin" endpinid="LatchD-553-in2" pointList="-292,-132,-284,-132" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Tunnel-170-pin" endpinid="LatchD-553-in0" pointList="-292,-148,-284,-148" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Tunnel-140-pin" endpinid="LatchD-553-in7" pointList="-292,-92,-284,-92" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Tunnel-158-pin" endpinid="LatchD-553-in1" pointList="-292,-140,-284,-140" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Tunnel-125-pin" endpinid="LatchD-553-in6" pointList="-292,-100,-284,-100" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Tunnel-149-pin" endpinid="LatchD-553-in3" pointList="-292,-124,-284,-124" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Tunnel-169-pin" endpinid="LatchD-553-Pin_clock" pointList="-292,-84,-284,-84" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="And Gate-554-in0" endpinid="Tunnel-62-pin" pointList="-284,-60,-292,-60" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="And Gate-554-in1" endpinid="Tunnel-165-pin" pointList="-284,-52,-292,-52" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="And Gate-554-out" endpinid="BinCounter-552-Pin_clk" pointList="-252,-56,-236,-56,-236,-76,-192,-76" />
+
+</circuit>
