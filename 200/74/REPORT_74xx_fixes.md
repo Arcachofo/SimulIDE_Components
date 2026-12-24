@@ -329,7 +329,7 @@ Script chips `mono122`, `mono123`, `mono221`, written from the TI datasheets (SD
 
 Negative controls: the 74221 benched as a 74123 fails 195/570, the 74123 as a 74221 fails 317/1114.
 
-Not modelled: the Schmitt hysteresis of the B inputs (script input pins use the default threshold); the minimum pulse with Cext = 0 (here the pulse needs a capacitor); K changing with Cext (one K for the '122/'123). **To verify (user):** layout and labels (active-low inputs `!1A`/`!A1` on the logic symbol with bubbles, `1A`/`A1` on the DIP as TI writes them; `1C`, `1RC`, `Rint` as on the 74121). Added to `74IC.xml`.
+Not modelled: the Schmitt hysteresis of the B inputs (script input pins use the default threshold); the minimum pulse with Cext = 0 (here the pulse needs a capacitor); K changing with Cext (one K for the '122/'123). Labels: active-low inputs `!1A`/`!A1` on the logic symbol with bubbles, `1A`/`A1` on the DIP as TI writes them; `1C`, `1RC`, `Rint` as on the 74121. Layout rearranged by the user (saved 2.1.0-RC1 rev 261222), re-bench PASS 3/3 (`regress_mono3.sh`). Added to `74IC.xml`.
 
 
 ### 4.9 New chip: 744066 quad bilateral switch (2026-12-24)

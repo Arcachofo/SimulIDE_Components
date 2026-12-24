@@ -1,105 +1,105 @@
-<circuit version="2.1.0-RC1" rev="261220" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" width="3200" height="2400" >
+<circuit version="2.1.0-RC1" rev="261222" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" links="1" width="3200" height="2400" >
 
-<item itemtype="Package" CircId="Package-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-292" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="1.7028,-15.1757" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="9" Name="74221" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=!1A; label=1A&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1B; label=1B&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=!1CLR; label=!1CLR&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=!1Q; label=!1Q&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=2Q; label=2Q&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=2C; label=2C&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=2RC; label=2RC&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=64; angle=0; length=8; space=0; id=!2A; label=2A&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=2B; label=2B&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=!2CLR; label=!2CLR&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=!2Q; label=!2Q&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=1Q; label=1Q&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=1C; label=1C&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=1RC; label=1RC&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=Vcc; label=Vcc&#xa;" />
+<item itemtype="Package" CircId="Package-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-388" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-16.7028,-16.3514" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="12" Name="74221" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" PinLabColor="#000000" Border="false" Pins="Pin; type=inv; xpos=-8; ypos=8; angle=180; length=8; space=0; id=!1A; label=!1A&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1B; label=1B&#xa;Pin; type=inv; xpos=-8; ypos=24; angle=180; length=8; space=0; id=!1CLR; label=!1CLR&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=1C; label=1C&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=1RC; label=1RC&#xa;Pin; type=inv; xpos=-8; ypos=56; angle=180; length=8; space=0; id=!2A; label=!2A&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=2B; label=2B&#xa;Pin; type=inv; xpos=-8; ypos=72; angle=180; length=8; space=0; id=!2CLR; label=!2CLR&#xa;Pin; type=; xpos=-8; ypos=80; angle=180; length=8; space=0; id=2C; label=2C&#xa;Pin; type=; xpos=-8; ypos=88; angle=180; length=8; space=0; id=2RC; label=2RC&#xa;Pin; type=; xpos=40; ypos=8; angle=0; length=8; space=0; id=1Q; label=1Q&#xa;Pin; type=inv; xpos=40; ypos=16; angle=0; length=8; space=0; id=!1Q; label=!1Q&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=2Q; label=2Q&#xa;Pin; type=inv; xpos=40; ypos=64; angle=0; length=8; space=0; id=!2Q; label=!2Q&#xa;" />
 
-<item itemtype="Package" CircId="Package-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-388" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-16.7028,-16.3514" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="5" Height="12" Name="74221" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=inv; xpos=-8; ypos=8; angle=180; length=8; space=0; id=!1A; label=!1A&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1B; label=1B&#xa;Pin; type=inv; xpos=-8; ypos=24; angle=180; length=8; space=0; id=!1CLR; label=!1CLR&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=1C; label=1C&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=1RC; label=1RC&#xa;Pin; type=inv; xpos=-8; ypos=56; angle=180; length=8; space=0; id=!2A; label=!2A&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=2B; label=2B&#xa;Pin; type=inv; xpos=-8; ypos=72; angle=180; length=8; space=0; id=!2CLR; label=!2CLR&#xa;Pin; type=; xpos=-8; ypos=80; angle=180; length=8; space=0; id=2C; label=2C&#xa;Pin; type=; xpos=-8; ypos=88; angle=180; length=8; space=0; id=2RC; label=2RC&#xa;Pin; type=; xpos=48; ypos=8; angle=0; length=8; space=0; id=1Q; label=1Q&#xa;Pin; type=inv; xpos=48; ypos=16; angle=0; length=8; space=0; id=!1Q; label=!1Q&#xa;Pin; type=; xpos=48; ypos=56; angle=0; length=8; space=0; id=2Q; label=2Q&#xa;Pin; type=inv; xpos=48; ypos=64; angle=0; length=8; space=0; id=!2Q; label=!2Q&#xa;" />
+<item itemtype="Package" CircId="Package-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-260" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="1.7028,-15.1757" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="9" Name="74221" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" PinLabColor="#000000" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=!1A; label=1A&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1B; label=1B&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=!1CLR; label=!1CLR&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=!1Q; label=!1Q&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=2Q; label=2Q&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=2C; label=2C&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=2RC; label=2RC&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=64; angle=0; length=8; space=0; id=!2A; label=2A&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=2B; label=2B&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=!2CLR; label=!2CLR&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=!2Q; label=!2Q&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=1Q; label=1Q&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=1C; label=1C&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=1RC; label=1RC&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=Vcc; label=Vcc&#xa;" />
 
-<item itemtype="MCU" CircId="mono221-1" mainComp="false" Show_id="false" Show_Val="true" Pos="0,-40" rotation="0" hflip="1" vflip="1" label="mono221-1" idLabPos="0,-20" labelrot="0" valLabPos="0,0" valLabRot="0" MainMcu="true" />
+<item itemtype="MCU" CircId="mono221-1" mainComp="false" Show_id="false" Show_Val="true" Pos="-336,-308" rotation="0" hflip="1" vflip="1" label="mono221-1" idLabPos="0,-20" labelrot="0" valLabPos="0,0" valLabRot="0" Package="1- mono221_DIP" MainMcu="true" />
 
-<item itemtype="Mosfet" CircId="Mosfet-0" mainComp="false" Show_id="false" Show_Val="false" Pos="100,100" rotation="0" hflip="1" vflip="1" label="Mosfet-0" idLabPos="18,0" labelrot="0" valLabPos="0,0" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="2.5 V" />
+<item itemtype="Mosfet" CircId="Mosfet-0" mainComp="false" Show_id="false" Show_Val="false" Pos="-268,-372" rotation="0" hflip="1" vflip="1" label="Mosfet-0" idLabPos="18,0" labelrot="0" valLabPos="0,0" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="2.5 V" />
 
-<item itemtype="Ground" CircId="Ground-0" mainComp="false" Show_id="false" Show_Val="false" Pos="180,100" rotation="0" hflip="1" vflip="1" label="Ground-0" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-0" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,-372" rotation="0" hflip="1" vflip="1" label="Ground-0" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
 
-<item itemtype="Ground" CircId="Ground-S0" mainComp="false" Show_id="false" Show_Val="false" Pos="108,140" rotation="0" hflip="1" vflip="1" label="Ground-S0" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-S0" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-332" rotation="0" hflip="1" vflip="1" label="Ground-S0" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
 
-<item itemtype="Connector" uid="Connector-GS0" startpinid="Mosfet-0-Sour" endpinid="Ground-S0-Gnd" pointList="108,116,108,124" />
+<item itemtype="Mosfet" CircId="Mosfet-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,-372" rotation="0" hflip="1" vflip="1" label="Mosfet-1" idLabPos="18,0" labelrot="0" valLabPos="0,0" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="2.5 V" />
 
-<item itemtype="Mosfet" CircId="Mosfet-1" mainComp="false" Show_id="false" Show_Val="false" Pos="100,160" rotation="0" hflip="1" vflip="1" label="Mosfet-1" idLabPos="18,0" labelrot="0" valLabPos="0,0" valLabRot="0" P_Channel="false" Depletion="false" RDSon="1 Ω" Threshold="2.5 V" />
+<item itemtype="Ground" CircId="Ground-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,-332" rotation="0" hflip="1" vflip="1" label="Ground-1" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
 
-<item itemtype="Ground" CircId="Ground-1" mainComp="false" Show_id="false" Show_Val="false" Pos="180,160" rotation="0" hflip="1" vflip="1" label="Ground-1" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-S1" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,-332" rotation="0" hflip="1" vflip="1" label="Ground-S1" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
 
-<item itemtype="Ground" CircId="Ground-S1" mainComp="false" Show_id="false" Show_Val="false" Pos="108,200" rotation="0" hflip="1" vflip="1" label="Ground-S1" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" />
+<item itemtype="Tunnel" CircId="Tunnel-W0" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-300" rotation="0" hflip="1" vflip="1" label="Tunnel-W0" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1A" IsBus="false" />
 
-<item itemtype="Connector" uid="Connector-GS1" startpinid="Mosfet-1-Sour" endpinid="Ground-S1-Gnd" pointList="108,176,108,184" />
+<item itemtype="Tunnel" CircId="Tunnel-W1" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-292" rotation="0" hflip="1" vflip="1" label="Tunnel-W1" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1B" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W0" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-40" rotation="0" hflip="1" vflip="1" label="Tunnel-W0" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1A" />
+<item itemtype="Tunnel" CircId="Tunnel-W2" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-284" rotation="0" hflip="1" vflip="1" label="Tunnel-W2" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1CLR" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W1" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-32" rotation="0" hflip="1" vflip="1" label="Tunnel-W1" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1B" />
+<item itemtype="Tunnel" CircId="Tunnel-W3" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-252" rotation="0" hflip="1" vflip="1" label="Tunnel-W3" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1RC" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W2" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-24" rotation="0" hflip="1" vflip="1" label="Tunnel-W2" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1CLR" />
+<item itemtype="Tunnel" CircId="Tunnel-W4" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-276" rotation="0" hflip="1" vflip="1" label="Tunnel-W4" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1Q" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W3" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,8" rotation="0" hflip="1" vflip="1" label="Tunnel-W3" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1RC" />
+<item itemtype="Tunnel" CircId="Tunnel-W5" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-268" rotation="0" hflip="1" vflip="1" label="Tunnel-W5" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1Q" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W4" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-16" rotation="0" hflip="1" vflip="1" label="Tunnel-W4" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1Q" />
+<item itemtype="Tunnel" CircId="Tunnel-W6" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-244" rotation="0" hflip="1" vflip="1" label="Tunnel-W6" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2A" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W5" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-8" rotation="0" hflip="1" vflip="1" label="Tunnel-W5" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!1Q" />
+<item itemtype="Tunnel" CircId="Tunnel-W7" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-236" rotation="0" hflip="1" vflip="1" label="Tunnel-W7" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2B" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W6" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,16" rotation="0" hflip="1" vflip="1" label="Tunnel-W6" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2A" />
+<item itemtype="Tunnel" CircId="Tunnel-W8" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-228" rotation="0" hflip="1" vflip="1" label="Tunnel-W8" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2CLR" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W7" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,24" rotation="0" hflip="1" vflip="1" label="Tunnel-W7" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2B" />
+<item itemtype="Tunnel" CircId="Tunnel-W9" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-196" rotation="0" hflip="1" vflip="1" label="Tunnel-W9" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2RC" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W8" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,32" rotation="0" hflip="1" vflip="1" label="Tunnel-W8" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2CLR" />
+<item itemtype="Tunnel" CircId="Tunnel-W10" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-220" rotation="0" hflip="1" vflip="1" label="Tunnel-W10" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2Q" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W9" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,64" rotation="0" hflip="1" vflip="1" label="Tunnel-W9" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2RC" />
+<item itemtype="Tunnel" CircId="Tunnel-W11" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-212" rotation="0" hflip="1" vflip="1" label="Tunnel-W11" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2Q" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W10" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,40" rotation="0" hflip="1" vflip="1" label="Tunnel-W10" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2Q" />
+<item itemtype="Tunnel" CircId="Tunnel-W12" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-396" rotation="0" hflip="1" vflip="1" label="Tunnel-W12" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1RC" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W11" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,48" rotation="0" hflip="1" vflip="1" label="Tunnel-W11" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="!2Q" />
+<item itemtype="Tunnel" CircId="Tunnel-W13" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-372" rotation="0" hflip="1" vflip="1" label="Tunnel-W13" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D0" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W12" mainComp="false" Show_id="false" Show_Val="false" Pos="108,76" rotation="0" hflip="1" vflip="1" label="Tunnel-W12" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1RC" />
+<item itemtype="Tunnel" CircId="Tunnel-W14" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-260" rotation="0" hflip="1" vflip="1" label="Tunnel-W14" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D0" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W13" mainComp="false" Show_id="false" Show_Val="false" Pos="60,100" rotation="0" hflip="1" vflip="1" label="Tunnel-W13" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D0" />
+<item itemtype="Tunnel" CircId="Tunnel-W15" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,-396" rotation="0" hflip="1" vflip="1" label="Tunnel-W15" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1C" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W14" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,0" rotation="0" hflip="1" vflip="1" label="Tunnel-W14" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D0" />
+<item itemtype="Tunnel" CircId="Tunnel-W16" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,-396" rotation="0" hflip="1" vflip="1" label="Tunnel-W16" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2RC" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W15" mainComp="false" Show_id="false" Show_Val="false" Pos="180,76" rotation="0" hflip="1" vflip="1" label="Tunnel-W15" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1C" />
+<item itemtype="Tunnel" CircId="Tunnel-W17" mainComp="false" Show_id="false" Show_Val="false" Pos="-372,-372" rotation="0" hflip="1" vflip="1" label="Tunnel-W17" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D1" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W16" mainComp="false" Show_id="false" Show_Val="false" Pos="108,136" rotation="0" hflip="1" vflip="1" label="Tunnel-W16" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2RC" />
+<item itemtype="Tunnel" CircId="Tunnel-W18" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-204" rotation="0" hflip="1" vflip="1" label="Tunnel-W18" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D1" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W17" mainComp="false" Show_id="false" Show_Val="false" Pos="60,160" rotation="0" hflip="1" vflip="1" label="Tunnel-W17" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D1" />
+<item itemtype="Tunnel" CircId="Tunnel-W19" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,-356" rotation="0" hflip="1" vflip="1" label="Tunnel-W19" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2C" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W18" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,56" rotation="0" hflip="1" vflip="1" label="Tunnel-W18" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="_D1" />
+<item itemtype="Connector" uid="Connector-GS0" startpinid="Mosfet-0-Sour" endpinid="Ground-S0-Gnd" pointList="-260,-356,-260,-348" />
 
-<item itemtype="Tunnel" CircId="Tunnel-W19" mainComp="false" Show_id="false" Show_Val="false" Pos="180,136" rotation="0" hflip="1" vflip="1" label="Tunnel-W19" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2C" />
+<item itemtype="Connector" uid="Connector-GS1" startpinid="Mosfet-1-Sour" endpinid="Ground-S1-Gnd" pointList="-340,-356,-340,-348" />
 
-<item itemtype="Connector" uid="Connector-W0" startpinid="Tunnel-W0-pin" endpinid="mono221-1-PORTCA0" pointList="-80,-40,-80,-40" />
+<item itemtype="Connector" uid="Connector-W0" startpinid="Tunnel-W0-pin" endpinid="mono221-1-PORTCA0" pointList="-352,-300,-344,-300" />
 
-<item itemtype="Connector" uid="Connector-W1" startpinid="Tunnel-W1-pin" endpinid="mono221-1-PORTCB0" pointList="-80,-32,-80,-32" />
+<item itemtype="Connector" uid="Connector-W1" startpinid="Tunnel-W1-pin" endpinid="mono221-1-PORTCB0" pointList="-352,-292,-344,-292" />
 
-<item itemtype="Connector" uid="Connector-W2" startpinid="Tunnel-W2-pin" endpinid="mono221-1-PORTCL0" pointList="-80,-24,-80,-24" />
+<item itemtype="Connector" uid="Connector-W2" startpinid="Tunnel-W2-pin" endpinid="mono221-1-PORTCL0" pointList="-352,-284,-344,-284" />
 
-<item itemtype="Connector" uid="Connector-W3" startpinid="Tunnel-W3-pin" endpinid="mono221-1-PORTCR0" pointList="-80,8,-80,8" />
+<item itemtype="Connector" uid="Connector-W3" startpinid="Tunnel-W3-pin" endpinid="mono221-1-PORTCR0" pointList="-352,-252,-344,-252" />
 
-<item itemtype="Connector" uid="Connector-W4" startpinid="Tunnel-W4-pin" endpinid="mono221-1-PORTCQ0" pointList="-80,-16,-80,-16" />
+<item itemtype="Connector" uid="Connector-W4" startpinid="Tunnel-W4-pin" endpinid="mono221-1-PORTCQ0" pointList="-352,-276,-344,-276" />
 
-<item itemtype="Connector" uid="Connector-W5" startpinid="Tunnel-W5-pin" endpinid="mono221-1-PORTCN0" pointList="-80,-8,-80,-8" />
+<item itemtype="Connector" uid="Connector-W5" startpinid="Tunnel-W5-pin" endpinid="mono221-1-PORTCN0" pointList="-352,-268,-344,-268" />
 
-<item itemtype="Connector" uid="Connector-W6" startpinid="Tunnel-W6-pin" endpinid="mono221-1-PORTCA1" pointList="-80,16,-80,16" />
+<item itemtype="Connector" uid="Connector-W6" startpinid="Tunnel-W6-pin" endpinid="mono221-1-PORTCA1" pointList="-352,-244,-344,-244" />
 
-<item itemtype="Connector" uid="Connector-W7" startpinid="Tunnel-W7-pin" endpinid="mono221-1-PORTCB1" pointList="-80,24,-80,24" />
+<item itemtype="Connector" uid="Connector-W7" startpinid="Tunnel-W7-pin" endpinid="mono221-1-PORTCB1" pointList="-352,-236,-344,-236" />
 
-<item itemtype="Connector" uid="Connector-W8" startpinid="Tunnel-W8-pin" endpinid="mono221-1-PORTCL1" pointList="-80,32,-80,32" />
+<item itemtype="Connector" uid="Connector-W8" startpinid="Tunnel-W8-pin" endpinid="mono221-1-PORTCL1" pointList="-352,-228,-344,-228" />
 
-<item itemtype="Connector" uid="Connector-W9" startpinid="Tunnel-W9-pin" endpinid="mono221-1-PORTCR1" pointList="-80,64,-80,64" />
+<item itemtype="Connector" uid="Connector-W9" startpinid="Tunnel-W9-pin" endpinid="mono221-1-PORTCR1" pointList="-352,-196,-344,-196" />
 
-<item itemtype="Connector" uid="Connector-W10" startpinid="Tunnel-W10-pin" endpinid="mono221-1-PORTCQ1" pointList="-80,40,-80,40" />
+<item itemtype="Connector" uid="Connector-W10" startpinid="Tunnel-W10-pin" endpinid="mono221-1-PORTCQ1" pointList="-352,-220,-344,-220" />
 
-<item itemtype="Connector" uid="Connector-W11" startpinid="Tunnel-W11-pin" endpinid="mono221-1-PORTCN1" pointList="-80,48,-80,48" />
+<item itemtype="Connector" uid="Connector-W11" startpinid="Tunnel-W11-pin" endpinid="mono221-1-PORTCN1" pointList="-352,-212,-344,-212" />
 
-<item itemtype="Connector" uid="Connector-W12" startpinid="Tunnel-W12-pin" endpinid="Mosfet-0-Dren" pointList="108,76,108,76" />
+<item itemtype="Connector" uid="Connector-W12" startpinid="Tunnel-W12-pin" endpinid="Mosfet-0-Dren" pointList="-260,-396,-260,-388" />
 
-<item itemtype="Connector" uid="Connector-W13" startpinid="Tunnel-W13-pin" endpinid="Mosfet-0-Gate" pointList="60,100,60,100" />
+<item itemtype="Connector" uid="Connector-W13" startpinid="Tunnel-W13-pin" endpinid="Mosfet-0-Gate" pointList="-292,-372,-284,-372" />
 
-<item itemtype="Connector" uid="Connector-W14" startpinid="Tunnel-W14-pin" endpinid="mono221-1-PORTCD0" pointList="-80,0,-80,0" />
+<item itemtype="Connector" uid="Connector-W14" startpinid="Tunnel-W14-pin" endpinid="mono221-1-PORTCD0" pointList="-352,-260,-344,-260" />
 
-<item itemtype="Connector" uid="Connector-W15" startpinid="Tunnel-W15-pin" endpinid="Ground-0-Gnd" pointList="180,76,180,76" />
+<item itemtype="Connector" uid="Connector-W15" startpinid="Tunnel-W15-pin" endpinid="Ground-0-Gnd" pointList="-204,-396,-204,-388" />
 
-<item itemtype="Connector" uid="Connector-W16" startpinid="Tunnel-W16-pin" endpinid="Mosfet-1-Dren" pointList="108,136,108,136" />
+<item itemtype="Connector" uid="Connector-W16" startpinid="Tunnel-W16-pin" endpinid="Mosfet-1-Dren" pointList="-340,-396,-340,-388" />
 
-<item itemtype="Connector" uid="Connector-W17" startpinid="Tunnel-W17-pin" endpinid="Mosfet-1-Gate" pointList="60,160,60,160" />
+<item itemtype="Connector" uid="Connector-W17" startpinid="Tunnel-W17-pin" endpinid="Mosfet-1-Gate" pointList="-372,-372,-364,-372" />
 
-<item itemtype="Connector" uid="Connector-W18" startpinid="Tunnel-W18-pin" endpinid="mono221-1-PORTCD1" pointList="-80,56,-80,56" />
+<item itemtype="Connector" uid="Connector-W18" startpinid="Tunnel-W18-pin" endpinid="mono221-1-PORTCD1" pointList="-352,-204,-344,-204" />
 
-<item itemtype="Connector" uid="Connector-W19" startpinid="Tunnel-W19-pin" endpinid="Ground-1-Gnd" pointList="180,136,180,136" />
+<item itemtype="Connector" uid="Connector-W19" startpinid="Tunnel-W19-pin" endpinid="Ground-1-Gnd" pointList="-204,-356,-204,-348" />
 
 </circuit>
