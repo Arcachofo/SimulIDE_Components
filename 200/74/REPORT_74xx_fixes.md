@@ -331,6 +331,18 @@ Negative controls: the 74221 benched as a 74123 fails 195/570, the 74123 as a 74
 
 Not modelled: the Schmitt hysteresis of the B inputs (script input pins use the default threshold); the minimum pulse with Cext = 0 (here the pulse needs a capacitor); K changing with Cext (one K for the '122/'123). **To verify (user):** layout and labels (active-low inputs `!1A`/`!A1` on the logic symbol with bubbles, `1A`/`A1` on the DIP as TI writes them; `1C`, `1RC`, `Rint` as on the 74121). Added to `74IC.xml`.
 
+
+### 4.9 New chip: 744066 quad bilateral switch (2026-12-24)
+
+From the TI CD74HC4066 datasheet (Rev. E, text layer): pinout 1 1Y, 2 1Z, 3 2Z, 4 2Y, 5 2E, 6 3E, 7 GND, 8 3Y, 9 3Z, 10 4Z, 11 4Y, 12 4E, 13 1E, 14 VCC; nE high: switch on. Each switch is a MuxAnalog with 1 address bit: address = nE, channel 1 = nZ (channel 0 left open), input = nY, enable tied to ground in the subcircuit. RON = 30 Ω (datasheet at VCC = 4.5 V: typ 25 Ω with the signal at VCC or GND, 35 Ω over the full range). Generator `~/simulide_74xx_bugs/bench/rebuild/mk4066.py`, bench `gen/bench24.py`, re-bench with `~/simulide_74xx_bugs/bench/regress_4066.sh` (PASS 2/2 from the library).
+
+| Bench | Result |
+|---|---|
+| Digital, both directions: every nE combination, Y driven → Z read and Z driven → Y read (off: pull-up) | 128/128 |
+| Analog: 5 V → 1Y, 1Z → 1 kΩ → ground, tester reads the voltage: off 0.0005 V, on 4.854 V (5·1000/1030), within 10 mV | 3/3 |
+
+Not modelled: RON changing with the signal voltage and VCC, off leakage, charge injection. The control input threshold is the MuxAnalog's 2.5 V. Added to `74IC.xml`. Rearranged by the user (saved by 2.1.0-RC1), re-bench PASS 2/2.
+
 ---
 
 ## 5. Still to do

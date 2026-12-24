@@ -244,6 +244,7 @@
     <item name="744052"  info="dual 4-channel analog multiplexer/demultiplexer " ></item>
     <item name="744053"  info="triple 2-channel analog multiplexer/demultiplexer " ></item>
     <item name="744060"  info="14-stage binary ripple counter with oscillator" ></item>
+    <item name="744066"  info="quad bilateral analog switch" ></item>
     <item name="744067"  info="high-speed 16-channel analog multiplexer/demultiplexer " ></item>
     <item name="744094"  info="8-bit three-state shift register/latch" ></item>
     <item name="744510"  info="BCD decade up/down counter" ></item>
