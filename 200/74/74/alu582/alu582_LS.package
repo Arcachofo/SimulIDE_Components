@@ -16,7 +16,7 @@
     <pin type="" xpos="48" ypos="16" angle="0" length="8" id="PF1" label="F1" />
     <pin type="" xpos="48" ypos="24" angle="0" length="8" id="PF2" label="F2" />
     <pin type="" xpos="48" ypos="32" angle="0" length="8" id="PF3" label="F3" />
-    <pin type="" xpos="48" ypos="40" angle="0" length="8" id="Co" label="C/!Bn+4" />
+    <pin type="" xpos="48" ypos="40" angle="0" length="8" id="Co" label="Co/!Bo" />
     <pin type="" xpos="48" ypos="48" angle="0" length="8" id="AB" label="A=B" />
     <pin type="" xpos="48" ypos="56" angle="0" length="8" id="P" label="!P" />
     <pin type="" xpos="48" ypos="64" angle="0" length="8" id="G" label="!G" />
