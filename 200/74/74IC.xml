@@ -97,6 +97,8 @@
     <item name="74114"  info="dual J-K negative-edge-triggered flip-flop, preset, shared clock and clear" ></item>
     <item name="74115"  info="dual J-K master-slave flip-flop, data lockout, reset" ></item>
     <item name="74121"  info="monostable multivibrator " ></item>
+    <item name="74122"  info="retriggerable monostable multivibrator, clear, internal timing resistor" ></item>
+    <item name="74123"  info="dual retriggerable monostable multivibrator, clear" ></item>
     <item name="74125"  info="quad bus buffer, 3-state outputs, active-low enables" ></item>
     <item name="74126"  info="quad bus buffer, 3-state outputs, active-high enables" ></item>
     <item name="74132"  info="quad 2-input NAND gate, Schmitt trigger" ></item>
@@ -155,6 +157,7 @@
   <itemset category="7400 Series/200-1999" type="Subcircuit" folder="74">
     <item name="74200"  info="256-bit RAM (256x1), inverting output" ></item>
     <item name="74219"  info="64-bit RAM (16x4), non-inverting outputs" ></item>
+    <item name="74221"  info="dual monostable multivibrator, Schmitt-trigger input, clear" ></item>
     <item name="74238"  info="3-to-8 line decoder/demultiplexer, active high outputs" ></item>
     <item name="74240"  info="octal (2*4 bit) buffers/drivers with tristate outputs" ></item>
     <item name="74242"  info="quad bus transceiver, inverting outputs" ></item>

@@ -1,0 +1,6 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="mono221" core="scripted" script="mono221_core.as" >
+
+    <ioport name="PORTC" pins="A0,B0,L0,Q0,N0,D0,R0,A1,B1,L1,Q1,N1,D1,R1" />
+</iou>

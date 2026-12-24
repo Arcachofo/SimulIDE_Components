@@ -310,6 +310,27 @@ Common chips that were missing from the library (none existed anywhere in the co
 
 The buffer gates (7428, 7437, 7438, 7440) behave as the plain gates: SimulIDE outputs have no current limit, so the higher drive of the real chips makes no difference here. **User (2026-12-24):** 74125 and 74126 rearranged (saved by 2.1.0-RC1, enables kept, re-bench PASS 8/8); the other six checked in the GUI: OK. Pinouts were written from memory (standard pinouts: 7428 = 7402, 7437/7438/74132 = 7400, 7440 = 7420, 7447 = 7446; 74125/74126: 1 !1OE, 2 1A, 3 1Y, 4 !2OE, 5 2A, 6 2Y, 8 3Y, 9 3A, 10 !3OE, 11 4Y, 12 4A, 13 !4OE). Added to `74IC.xml` in numeric order.
 
+
+### 4.8 New chips: monostables 74122, 74123, 74221 (2026-12-24)
+
+Script chips `mono122`, `mono123`, `mono221`, written from the TI datasheets (SDLS043 for '122/'123, SDLS213B for '221; pinouts and function tables checked on the scanned pages). Generator `~/simulide_74xx_bugs/bench/rebuild/mkmono.py`, bench `gen/bench23.py`, re-bench with `~/simulide_74xx_bugs/bench/regress_mono3.sh` (PASS 3/3 from the library).
+
+**Timing, as on the real chips:** the timing capacitor goes between C and RC, the resistor from RC to Vcc (74122: or connect Rint to Vcc, a 10 kΩ Resistor inside the subcircuit between Rint and RC, as the datasheet). A trigger discharges the capacitor through a MOSFET in the subcircuit (RDSon 1 Ω, RC to ground, gate driven by the script); then it charges through the resistor and the pulse ends at a threshold. The C pin is tied to ground in the subcircuit (datasheet: "the Cext node is already tied to the ground lead internally").
+- 74122, 74123: tw = 0.35·R·C (datasheet Figure 7: K = 0.37 at 0.01 µF, 0.34 at 0.1 µF, 0.33 at ≥ 1 µF; one value chosen). Retriggerable. !CLR low ends the pulse; !CLR rising with A low and B high triggers (function table).
+- 74221: tw = ln2·R·C ≈ 0.7·R·C (datasheet). Not retriggerable. !CLR rising triggers only if A was high or B low while !CLR was high (function table footnote ‡).
+- Measured (10 kΩ): 74122/74123 36.5 µs with 10 nF (theory 35), 351.5 µs with 100 nF (350); 74221 70.5 µs (69.3), 694.5 µs (693). The extra ~1.5 µs is the discharge (one or two 1 µs simulation steps).
+- Two simulator details found on the way: `IoPin.setImpedance()` has no effect on an open-collector pin (the output impedance is set again on every state change), so a script pin cannot discharge a capacitor fast (40 Ω): hence the MOSFET. While the MOSFET conducts, the RC node reads below the capacitor voltage (by ~0.08 V at 100 nF), so the end threshold is computed from the first reading after the MOSFET turns off; with the reading taken during discharge the pulses were 4 % short.
+
+| Chip | Bench (10 kΩ, 10 nF, ±3 µs window at the pulse end) |
+|---|---|
+| 74123 | 570/570: A falling, B rising, no-trigger cases, retrigger, clear ends the pulse, clear rising triggers, both halves together |
+| 74221 | 1114/1114: same, retrigger ignored, clear rising only after conditioning (footnote ‡) |
+| 74122 | 224/224 with Rint to Vcc (no external resistor) |
+
+Negative controls: the 74221 benched as a 74123 fails 195/570, the 74123 as a 74221 fails 317/1114.
+
+Not modelled: the Schmitt hysteresis of the B inputs (script input pins use the default threshold); the minimum pulse with Cext = 0 (here the pulse needs a capacitor); K changing with Cext (one K for the '122/'123). **To verify (user):** layout and labels (active-low inputs `!1A`/`!A1` on the logic symbol with bubbles, `1A`/`A1` on the DIP as TI writes them; `1C`, `1RC`, `Rint` as on the 74121). Added to `74IC.xml`.
+
 ---
 
 ## 5. Still to do
