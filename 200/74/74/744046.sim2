@@ -1,0 +1,65 @@
+<circuit version="2.1.0-RC1" rev="261222" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" links="1" width="3200" height="2400" >
+
+<item itemtype="Package" CircId="Package-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-388" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-16.7028,-16.3514" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="10" Name="744046" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" PinLabColor="#000000" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=SIGIN; label=SIG&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=COMPIN; label=COMP&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=INH; label=INH&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=VCOIN; label=VCOI&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=C1A; label=C1A&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=C1B; label=C1B&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=R1; label=R1&#xa;Pin; type=; xpos=-8; ypos=72; angle=180; length=8; space=0; id=R2; label=R2&#xa;Pin; type=; xpos=40; ypos=8; angle=0; length=8; space=0; id=PC1OUT; label=PC1&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=PC2OUT; label=PC2&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=PC3OUT; label=PC3&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=PCPOUT; label=PCP&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=VCOOUT; label=VCO&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=DEMOUT; label=DEM&#xa;" />
+
+<item itemtype="Package" CircId="Package-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-476,-292" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="1.7028,-15.1757" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="9" Name="744046" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" PinLabColor="#000000" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=PCPOUT; label=PCP&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=PC1OUT; label=PC1&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=COMPIN; label=COMP&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=VCOOUT; label=VCO&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=INH; label=INH&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=C1A; label=C1A&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=C1B; label=C1B&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=64; angle=0; length=8; space=0; id=VCOIN; label=VCOI&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=DEMOUT; label=DEM&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=R1; label=R1&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=R2; label=R2&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=PC2OUT; label=PC2&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=SIGIN; label=SIG&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=PC3OUT; label=PC3&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=Vcc; label=Vcc&#xa;" />
+
+<item itemtype="MCU" CircId="pll4046-1" mainComp="false" Show_id="false" Show_Val="true" Pos="-336,-368" rotation="0" hflip="1" vflip="1" label="pll4046-1" idLabPos="0,-20" labelrot="0" valLabPos="0,0" valLabRot="0" Package="1- pll4046_DIP" MainMcu="true" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W0" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-320" rotation="0" hflip="1" vflip="1" label="Tunnel-W0" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="PCPOUT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W1" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-344" rotation="0" hflip="1" vflip="1" label="Tunnel-W1" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="PC1OUT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W2" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-352" rotation="0" hflip="1" vflip="1" label="Tunnel-W2" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="COMPIN" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W3" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-312" rotation="0" hflip="1" vflip="1" label="Tunnel-W3" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="VCOOUT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W4" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-304" rotation="0" hflip="1" vflip="1" label="Tunnel-W4" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="INH" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W5" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-296" rotation="0" hflip="1" vflip="1" label="Tunnel-W5" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="C1A" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W6" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-288" rotation="0" hflip="1" vflip="1" label="Tunnel-W6" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="C1B" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W7" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-280" rotation="0" hflip="1" vflip="1" label="Tunnel-W7" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="VCOIN" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W8" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-272" rotation="0" hflip="1" vflip="1" label="Tunnel-W8" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DEMOUT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W9" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-264" rotation="0" hflip="1" vflip="1" label="Tunnel-W9" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="R1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W10" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-256" rotation="0" hflip="1" vflip="1" label="Tunnel-W10" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="R2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W11" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-336" rotation="0" hflip="1" vflip="1" label="Tunnel-W11" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="PC2OUT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W12" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-360" rotation="0" hflip="1" vflip="1" label="Tunnel-W12" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIGIN" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-W13" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-328" rotation="0" hflip="1" vflip="1" label="Tunnel-W13" idLabPos="-39,-6" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="PC3OUT" IsBus="false" />
+
+<item itemtype="Connector" uid="Connector-W0" startpinid="Tunnel-W0-pin" endpinid="pll4046-1-PORTCPP" pointList="-352,-320,-344,-320" />
+
+<item itemtype="Connector" uid="Connector-W1" startpinid="Tunnel-W1-pin" endpinid="pll4046-1-PORTCP1" pointList="-352,-344,-344,-344" />
+
+<item itemtype="Connector" uid="Connector-W2" startpinid="Tunnel-W2-pin" endpinid="pll4046-1-PORTCCI" pointList="-352,-352,-344,-352" />
+
+<item itemtype="Connector" uid="Connector-W3" startpinid="Tunnel-W3-pin" endpinid="pll4046-1-PORTCVO" pointList="-352,-312,-344,-312" />
+
+<item itemtype="Connector" uid="Connector-W4" startpinid="Tunnel-W4-pin" endpinid="pll4046-1-PORTCIH" pointList="-352,-304,-344,-304" />
+
+<item itemtype="Connector" uid="Connector-W5" startpinid="Tunnel-W5-pin" endpinid="pll4046-1-PORTCCA" pointList="-352,-296,-344,-296" />
+
+<item itemtype="Connector" uid="Connector-W6" startpinid="Tunnel-W6-pin" endpinid="pll4046-1-PORTCCB" pointList="-352,-288,-344,-288" />
+
+<item itemtype="Connector" uid="Connector-W7" startpinid="Tunnel-W7-pin" endpinid="pll4046-1-PORTCVI" pointList="-352,-280,-344,-280" />
+
+<item itemtype="Connector" uid="Connector-W8" startpinid="Tunnel-W8-pin" endpinid="pll4046-1-PORTCDM" pointList="-352,-272,-344,-272" />
+
+<item itemtype="Connector" uid="Connector-W9" startpinid="Tunnel-W9-pin" endpinid="pll4046-1-PORTCRA" pointList="-352,-264,-344,-264" />
+
+<item itemtype="Connector" uid="Connector-W10" startpinid="Tunnel-W10-pin" endpinid="pll4046-1-PORTCRB" pointList="-352,-256,-344,-256" />
+
+<item itemtype="Connector" uid="Connector-W11" startpinid="Tunnel-W11-pin" endpinid="pll4046-1-PORTCP2" pointList="-352,-336,-344,-336" />
+
+<item itemtype="Connector" uid="Connector-W12" startpinid="Tunnel-W12-pin" endpinid="pll4046-1-PORTCSI" pointList="-352,-360,-344,-360" />
+
+<item itemtype="Connector" uid="Connector-W13" startpinid="Tunnel-W13-pin" endpinid="pll4046-1-PORTCP3" pointList="-352,-328,-344,-328" />
+
+</circuit>

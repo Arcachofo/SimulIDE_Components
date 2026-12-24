@@ -1,0 +1,20 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="Package" width="5" height="15" background="" type="Logic" >
+
+    <pin type="" xpos="-8" ypos="8" angle="180" length="8" id="SI" label="SI" />
+    <pin type="" xpos="-8" ypos="16" angle="180" length="8" id="CI" label="CI" />
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" id="P1" label="P1" />
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" id="P2" label="P2" />
+    <pin type="" xpos="-8" ypos="40" angle="180" length="8" id="P3" label="P3" />
+    <pin type="" xpos="-8" ypos="48" angle="180" length="8" id="PP" label="PP" />
+    <pin type="" xpos="-8" ypos="56" angle="180" length="8" id="VO" label="VO" />
+    <pin type="" xpos="-8" ypos="64" angle="180" length="8" id="IH" label="IH" />
+    <pin type="" xpos="-8" ypos="72" angle="180" length="8" id="CA" label="CA" />
+    <pin type="" xpos="-8" ypos="80" angle="180" length="8" id="CB" label="CB" />
+    <pin type="" xpos="-8" ypos="88" angle="180" length="8" id="VI" label="VI" />
+    <pin type="" xpos="-8" ypos="96" angle="180" length="8" id="DM" label="DM" />
+    <pin type="" xpos="-8" ypos="104" angle="180" length="8" id="RA" label="RA" />
+    <pin type="" xpos="-8" ypos="112" angle="180" length="8" id="RB" label="RB" />
+
+</packageB>

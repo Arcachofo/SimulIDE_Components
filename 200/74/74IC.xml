@@ -240,6 +240,7 @@
     <item name="744024"  info="7-stage ripple carry binary counter" ></item>
     <item name="744028"  info="BCD to decimal decoder" ></item>
     <item name="744040"  info="12-stage binary ripple counter" ></item>
+    <item name="744046"  info="phase-locked loop with VCO" ></item>
     <item name="744051"  info="high-speed 8-channel analog multiplexer/demultiplexer " ></item>
     <item name="744052"  info="dual 4-channel analog multiplexer/demultiplexer " ></item>
     <item name="744053"  info="triple 2-channel analog multiplexer/demultiplexer " ></item>

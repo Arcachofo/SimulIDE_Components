@@ -1,0 +1,6 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="pll4046" core="scripted" script="pll4046_core.as" >
+
+    <ioport name="PORTC" pins="SI,CI,P1,P2,P3,PP,VO,IH,CA,CB,VI,DM,RA,RB" />
+</iou>

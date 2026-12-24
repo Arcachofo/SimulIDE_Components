@@ -343,6 +343,23 @@ From the TI CD74HC4066 datasheet (Rev. E, text layer): pinout 1 1Y, 2 1Z, 3 2Z, 
 
 Not modelled: RON changing with the signal voltage and VCC, off leakage, charge injection. The control input threshold is the MuxAnalog's 2.5 V. Added to `74IC.xml`. Rearranged by the user (saved by 2.1.0-RC1), re-bench PASS 2/2.
 
+
+### 4.10 New chip: 744046 phase-locked loop (2026-12-24)
+
+Script chip `pll4046`, written from the TI CD74HC4046A datasheet (SCHS204J; pinout, pin descriptions and phase comparator descriptions from the text, VCO from the typical curves). Pinout: 1 PCPOUT, 2 PC1OUT, 3 COMPIN, 4 VCOOUT, 5 INH, 6 C1A, 7 C1B, 8 GND, 9 VCOIN, 10 DEMOUT, 11 R1, 12 R2, 13 PC2OUT, 14 SIGIN, 15 PC3OUT, 16 VCC. Generator `~/simulide_74xx_bugs/bench/rebuild/mk4046.py`, bench `gen/bench26.py`, re-bench with `~/simulide_74xx_bugs/bench/regress_4046.sh` (PASS 4/4 from the library).
+
+- **Phase comparators** (datasheet text): PC1 = SIGIN xor COMPIN; PC2 = positive edge phase/frequency detector with 3-state output (SIGIN leads: high, lags: low, else 3-state), PCPOUT high while PC2 is 3-state (lock indicator); PC3 = RS flip-flop set by SIGIN rising, reset by COMPIN rising.
+- **VCO**: C1 between C1A and C1B, R1 to GND, optional R2 to GND (offset). The R1 pin is held at VCOIN − 0.4 V and the R2 pin at 0.9·VCC through a 100 Ω sense resistance, so the script measures the currents I1 = (VCOIN − 0.4)/R1 and I2 = 0.9·VCC/R2 (the real VCO is current driven too). C1 is measured at the start (1 µA for 20 µs). f = (I1 + I2)/(4·C1·0.116 V), i.e. f ≈ 2.15·(VCOIN − 0.4)/(R1·C1) + 9.7/(R2·C1): fitted to the typical curves at VCC = 4.5 V (Figure 18: 266 Hz vs ≈ 290 Hz at VCOIN = 2.25 V, 86 vs ≈ 100 Hz at 1 V; Figure 19: 13.9 vs ≈ 14 kHz at 4 V; Figure 27: offset 4.4 vs ≈ 5 kHz). VCOOUT (50 % duty) is made with timed events, so the frequency does not depend on the simulation step. DEMOUT = VCOIN (25 Ω, datasheet RD). INH high: VCO stopped (VCOOUT low), DEMOUT off.
+
+| Bench | Result |
+|---|---|
+| Phase comparators: 200 random SIGIN/COMPIN edges, PC1, PC2 (3-state seen through 10 kΩ to 2.5 V), PC3, PCPOUT against a model of the datasheet text | 800/800 |
+| VCO R1 = 100 kΩ, C1 = 1 nF: VCOIN 1.0 / 2.5 / 4.0 V → 12918 / 45214 / 77509 Hz (model 12931 / 45259 / 77586, tolerance 0.5 %), DEMOUT, INH | 8/8 |
+| VCO R1 = 47 kΩ, R2 = 470 kΩ, C1 = 10 nF: VCOIN 0.2 / 1.5 / 3.0 / 4.5 V (offset alone at 0.2 V: 2063 Hz) | 10/10 |
+| PLL with PC2: tester square wave → SIGIN, VCOOUT → COMPIN, PC2OUT → 10 kΩ → VCOIN, 1 kΩ + 100 nF to GND: locks to 30 kHz (VCO 29997 Hz, VCOIN 1.75 V), then to 45 kHz (44997 Hz, 2.44 V) | 2/2 |
+
+Not modelled: the self-biasing SIGIN amplifier (small AC signals need full logic levels here), VCO nonlinearity near the supply rails, temperature, C1 changed while running (C1 is measured once at the start), C1A/C1B waveform (they stay low; the VCO timing is computed). VCC taken as 5 V. Pin labels shortened (user, 2026-12-24: the datasheet names made the DIP and logic symbol too wide): "OUT"/"IN" dropped (PCP, PC1, PC2, PC3, COMP, SIG, DEM), VCOOUT → VCO, VCOIN → VCOI; ids keep the datasheet names; logic symbol width 6 → 5. Re-bench PASS 4/4. Layout rearranged by the user (saved 2.1.0-RC1 rev 261222), re-bench PASS 4/4. Added to `74IC.xml`.
+
 ---
 
 ## 5. Still to do
