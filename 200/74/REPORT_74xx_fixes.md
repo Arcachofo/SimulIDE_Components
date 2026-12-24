@@ -225,7 +225,7 @@ Added: 64 chips, `parity_check/` (MCU used by 74180 and 74280) and 64 menu entri
 
 ### 4.3 DIP pinouts to verify (user)
 
-Unsure about: 7451, 7454, 7455, 7464, 7465, 7471, 7478, 7487, 74121, 74171, 74200, 74276, 74301, 74583.
+Confirmed by the user (2026-12-24): 7451, 7454, 7455. Unsure about: 7464, 7465, 7471, 7478, 7487, 74121, 74171, 74200, 74276, 74301, 74583.
 74280: G and I swapped (harmless, parity is symmetric). 74595, 744051 checked OK.
 
 ### 4.4 Converted from `.sim1` (15 chips, 2026-12-23)
@@ -256,13 +256,39 @@ Bench models are written from the chip functions; where a model detail comes fro
 
 **74181 replaced by the scripted version (2026-12-23).** Source: `SimulIDE-Components-.old/Scripted/74181/` (`74181_core.as`, 2023). As found it was wrong: it complemented the data pins (active-low data) but used the active-high function table, so logic functions came out as their duals and the asymmetric arithmetic functions were wrong; !G and !P were never computed (always low); A=B was high when the F pins were all low. Benched: 650 of 700 checks failed. The core was rewritten (`74/alu181/alu181_core.as`) on pin levels with the same U/V equations as the gate version. Result: **16384/16384** (every input combination) for both the gate version and the scripted version, so the two are identical on every input. `74/74181.sim2` now holds the two packages, 22 tunnels and one scripted MCU (`alu181`, found in `74/alu181/` like `parity_check/`), instead of 432 items. The gate version is kept in `~/simulide_74xx_bugs/backup_74181_gates/74181_gates.sim2` (its A=B is push-pull). A=B of the scripted version is open collector, as the real chip (`setPinMode(2)`): with the subcircuit layout rearranged by the user, 16384/16384 with a pull-up, and without a pull-up A=B never goes high (700/700, 110 of them cases where it switches off). GUI: A=B needs a pull-up resistor.
 
-DIP pinouts compared with standard pinouts from memory (not with datasheets): they look right for 74181, 74182, 74381, 74382, 7496, 7497, 74597, 74643, 74670, 74502, 74503. **Not sure, to verify (user):** 74504, 74582. 7498 and 7499 verified by the user against the datasheet (2026-12-23). Labels: 74381/74382 "Ucc" changed to "Vcc". 7498 clock (user: pinout OK): label `!C` → logic symbol `>Ck` (with bubble), DIP `!Ck` (id `!C` kept), the convention used by the 7473; bench 160/160. 74597 and 74643 use "Vdd" (left as is).
+DIP pinouts compared with standard pinouts from memory (not with datasheets): they look right for 74181, 74182, 74381, 74382, 7496, 7497, 74597, 74643, 74670, 74502, 74503. **Not sure, to verify (user):** 74504. 74582 checked against the datasheet: correct (labels now as the datasheet, see 4.6). 7498 and 7499 verified by the user against the datasheet (2026-12-23). Labels: 74381/74382 "Ucc" changed to "Vcc". 7498 clock (user: pinout OK): label `!C` → logic symbol `>Ck` (with bubble), DIP `!Ck` (id `!C` kept), the convention used by the 7473; bench 160/160. 74597 and 74643 use "Vdd" (left as is).
 
 `74_full/` variants of 74280, 7454 and 7464: same items, same pinout and labels as the installed ones (layout only); they also pass the benches. Nothing to change.
 
 ### 4.5 Bench notes
 
 Generators for the 15 converted chips: `bench18.py` (t*), `bench19.py` (74643), `bench20.py` (SAR closed loop, a*). Generators `bench13.py` (q*), `bench14.py` (r*), `bench15.py` (s*: sequential and memories), `bench16.py` (74593, bidirectional port), `bench17.py` (74121 with external RC). Re-run all 64: `~/simulide_74xx_bugs/bench/regress_new64.sh`. 74180/74280 need `parity_check/` in the bench `data/` folder (the script copies it). 74190/74191: !CE is changed only while CK is high (datasheet), otherwise it makes clock edges. 74199: CINH is changed only while CLK is high, for the same reason. Memories: before the chip-select checks the bench writes all ones, so a selected chip reads 0 (complement outputs) and "off" can not be mistaken for data.
+
+### 4.6 Rebuilt with current components (2026-12-24)
+
+**GUI build:** rearrange these in a build of this source tree (e.g. `build_22/executables/SimulIDE_2.1.0-RC1`), not in SimulIDE 2.0.0-. An older build drops properties it does not know (`Sync_Load`) when it saves. After any GUI save, the chip is benched again.
+
+74597, 74182 and 7497 were also rearranged by the user in 2.0.0- (2026-12-24). Checked: no setting that matters was lost. The 74597 ShiftReg uses the asynchronous load (the default when `Sync_Load` is missing). Reset polarities are kept (now in `invertPins`). In the 74182 the user also edited the logic symbol (width, label spaces). Bench after the save: 74597 267/267, 74182 512/512, 7497 670/670 (and the !EI test 135/135).
+
+7496, 7494, 74381 and 74382 also rearranged by the user in 2.0.0- (2026-12-24). Nothing that matters lost: ShiftRegs use the asynchronous load, reset polarities kept, script chips only got a package choice. Bench after the save: 7496 200/200 (preset test 146/146), 7494 240/240 (338/338), 74381 and 74382 4096/4096 (full tables).
+
+Gate-level chips rebuilt with the components SimulIDE has now. The packages and pin ids are kept, so the pinout and old circuits are unchanged. Each chip is benched with the same generator as before. The old version is in git (components repo, commit `06d7dbb`). Builder `~/simulide_74xx_bugs/bench/gen/mkcirc.py`, one script per chip in `~/simulide_74xx_bugs/bench/rebuild/`. The new files have a current header (`rev="261220"`), so the old `invertPins` meaning no longer applies to them. The tunnels have no layout yet: rearrange in the GUI.
+
+| Chip | Before | Now | Bench |
+|---|---|---|---|
+| 7499 | 173 items (gates, RS flip-flops) | ShiftReg (4 bits, parallel, synchronous load, falling-edge clock) + Function: serial in = J·!QA + !K·QA (J-!K first stage), clock = MODE ? CL : CR, !QD. 46 items. Rearranged by the user (2026-12-24) in SimulIDE 2.0.0- (`Simulide2/simulide/build_debug`), which has no "Synchronous Load" option: the save dropped `Sync_Load="true"` (16/121 fails: load as soon as MODE goes high) and listed the clock twice in `invertPins` (`in1,in4,in3,in1,`, the getPins bug of 3.x). Restored `Sync_Load="true"` and removed the duplicate, layout kept: 121/121 | 121/121 |
+| 74597 | 227 items (16 D flip-flops, 24 AND) | LatchD (8 bits, clocked by STCP) → ShiftReg (8 bits, asynchronous load while !PL low, !MR clears the shift register only) + Function (inverter for !PL). 69 items | 267/267 |
+| 74182 | 162 items (gates) | One Function with the lookahead equations (Cn+x, Cn+y, Cn+z, !G, !P). 31 items | 512/512 (all inputs) |
+| 7497 | 275 items (6 J-K flip-flops, gates) | BinCounter (6 bits, MR clears) + LatchD (1 bit, holds !EI while CLK is high) + Function (rate gating, Z, Y, !EO, counter clock). Clock = CLK AND enabled: the latch stops an extra count when !EI goes low while CLK is high (as on the real chip, where !EI acts at the clock edge). Extra test: old and new pass, a version without the latch fails. 71 items | 670/670, extra 135/135 |
+| 7496 | 93 items (5 D flip-flops, gates) | ShiftReg (5 bits, asynchronous load while PE high, !CLR clears) + Function: the load data is Q OR preset data, so a preset only sets bits, as on the real chip. 62 items | 200/200; extra test with presets over shifted-in data: old and new 146/146, a version loading only the preset data fails 104/146 |
+| 7494 | 97 items (4 D flip-flops, gates) | Same structure: ShiftReg (4 bits, CLR active high) loads Q OR (P1·PE1) OR (P2·PE2) while PE1 or PE2 is high. 66 items | 240/240 (bench15); extra test: old and new 338/338 |
+| 74381 | 208 non-connector items (46 AND, gates) | Script chip `alu381` (folder `74/alu381/`, like `alu181`): F for the 8 functions, !G and !P from the x,y carry chain with propagate = x xor y; in the logic modes the chain gets x = F, y = 0, as in the gate version | Full truth table of the old chip (all 4096 inputs, every output): 4096/4096 |
+| 74382 | 213 non-connector items | Script chip `alu382`: F, Co, OVR (carry into bit 3 xor carry out); logic modes: Co = OVR = carry of F + Ci, as in the gate version | 4096/4096 (full table) |
+| 74582 | 202 non-connector items | Script chip `alu582`, written from the 54F/74F582 datasheet (National Semiconductor, user's copy): add / subtract by 9's complement addition (C/!B high: A−B, low: A−B−1, borrow active low), binary to BCD conversion (A 10–15, B = 0), A=B open collector (as the datasheet; was push-pull). **Fixed:** !G was active for a digit sum of 9: through a 'F182 that gave a false carry into the next decade (e.g. 4 + 5, no carry in). Now !G = sum ≥ 10, !P = sum ≥ 9 (the old !P was missing at some even sums ≥ 10). Same as the old chip on valid BCD inputs for F, C/!Bn+4 and A=B, and on binary to BCD. With invalid B (10–15) the old results came from the gate structure; the datasheet does not define them, and they now follow the same arithmetic. Pin labels changed to the datasheet names (user, 2026-12-24): `S/!A` → `!A/S`, `Ci/!Bi` → `C/!B`, `Co/!Bo` → `C/!Bn+4`; ids kept, so existing circuits still connect. Rearranged by the user (saved by 2.1.0-RC1), re-checked 1024/1024 | 1024/1024 against the model (all inputs); original bench 400/400; A=B without pull-up never high (1024/1024) |
+
+Combinational chips are compared with a truth table captured from the old chip (`gen/truth.py capture` / `check`, tables in `~/simulide_74xx_bugs/bench/rebuild/tt/`), so the new version matches on every input and every output, including outputs the bench models do not check.
+
+Function component: write `&` raw in `Functions`, not `&amp;`. SimulIDE does not unescape it, and the script fails to compile (all outputs low).
 
 ---
 
@@ -272,9 +298,9 @@ Generators for the 15 converted chips: `bench18.py` (t*), `bench19.py` (74643), 
 |---|---|
 | 744515 | Outputs go high through 20 kΩ pull-ups on inhibit (weak high, real CD4515 drives high). Could be done exactly with an output stage of gates, if needed |
 | 74157 | Works, but disabled → low relies on the tri-stated `Mux` output reading 0 at the buffer. Could get the 74158 OR-gate treatment (AND with E) to be robust |
-| New chips | DIP pinouts to verify in 4.3 and 4.4; 74582 !P/!G and 74502–504 timing details need datasheets (4.4) |
+| New chips | DIP pinouts to verify in 4.3 and 4.4; 74502–504 timing details need the Am2502 datasheet (4.4) |
 | Pinout not verified | 74115: no datasheet found. Function benched (98/98) as a dual J-K with data lockout and clear, same as the 74111 without preset |
-| Rebuild with newer components | Several ported subcircuits (the ones converted from `.sim1`) were built from gates and flip-flops because the components did not exist then. Rebuild them with today's components, e.g. 7499 (bidirectional shift register) with the `ShiftReg` component plus a little logic around it. Next session |
+| Rebuild with newer components | Several ported subcircuits (the ones converted from `.sim1`) were built from gates and flip-flops because the components did not exist then. Rebuild them with today's components (in progress, see 4.6: 7499, 74597, 74182, 7497, 7496, 7494, 74381, 74382, 74582 done) |
 
 ---
 

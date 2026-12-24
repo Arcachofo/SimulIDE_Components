@@ -1,0 +1,10 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="alu582" core="scripted" script="alu582_core.as" >
+
+    <ioport name="PORTA" pins="4" />
+    <ioport name="PORTB" pins="4" />
+    <ioport name="PORTF" pins="4" />
+
+    <ioport name="PORTC" pins="Ci,AS,Co,AB,P,G" />
+</iou>
