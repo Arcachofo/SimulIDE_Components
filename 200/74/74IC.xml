@@ -28,15 +28,20 @@
     <item name="7425"  info="dual 4-input NOR gate with strobe " ></item>
     <item name="7426"  info="quad 2-input NAND gate, open-collector" ></item>
     <item name="7427"  info="triple 3-input NOR gate" ></item>
+    <item name="7428"  info="quad 2-input NOR buffer" ></item>
     <item name="7430"  info="single 8-input NAND gate" ></item>
     <item name="7432"  info="quad 2-input OR gate" ></item>
     <item name="7433"  info="quad 2-input NOR gate, open-collector" ></item>
     <item name="7434"  info="hex buffer gate" ></item>
     <item name="7435"  info="hex buffer gate, open-collector" ></item>
     <item name="7436"  info="quad 2-input NOR gate" ></item>
+    <item name="7437"  info="quad 2-input NAND buffer" ></item>
+    <item name="7438"  info="quad 2-input NAND buffer, open-collector" ></item>
+    <item name="7440"  info="dual 4-input NAND buffer" ></item>
     <item name="7442"  info="BCD to decimal decoder" ></item>
     <item name="7445"  info="BCD to decimal decoder, open-collector" ></item>
     <item name="7446"  info="BCD to 7-segment display decoder, open-collector" ></item>
+    <item name="7447"  info="BCD to 7-segment display decoder, open-collector" ></item>
     <item name="7448"  info="BCD to 7-segment display decoder, open-collector, pullups" ></item>
     <item name="7449"  info="BCD to 7-segment display decoder, open-collector" ></item>
     <item name="7451"  info="dual 2-2-input AND-OR-Invert (AOI) gate" ></item>
@@ -92,6 +97,9 @@
     <item name="74114"  info="dual J-K negative-edge-triggered flip-flop, preset, shared clock and clear" ></item>
     <item name="74115"  info="dual J-K master-slave flip-flop, data lockout, reset" ></item>
     <item name="74121"  info="monostable multivibrator " ></item>
+    <item name="74125"  info="quad bus buffer, 3-state outputs, active-low enables" ></item>
+    <item name="74126"  info="quad bus buffer, 3-state outputs, active-high enables" ></item>
+    <item name="74132"  info="quad 2-input NAND gate, Schmitt trigger" ></item>
     <item name="74137"  info="3-to-8 line decoder/demultiplexer, address latch, inverting outputs" ></item>
     <item name="74138"  info="3-to-8 line decoder/demultiplexer, inverting outputs" ></item>
     <item name="74139"  info="dual 2-to-4 line decoder/demultiplexer, inverting outputs" ></item>

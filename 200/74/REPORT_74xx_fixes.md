@@ -292,6 +292,24 @@ Combinational chips are compared with a truth table captured from the old chip (
 
 Function component: write `&` raw in `Functions`, not `&amp;`. SimulIDE does not unescape it, and the script fails to compile (all outputs low).
 
+
+### 4.7 New chips: quick wins (2026-12-24)
+
+Common chips that were missing from the library (none existed anywhere in the components repo). Generator `~/simulide_74xx_bugs/bench/rebuild/mkquick.py`, benches added to `gen/bench8.py` and `gen/bench10.py`, re-bench all with `~/simulide_74xx_bugs/bench/regress_quick8.sh` (PASS 8/8 from the library).
+
+| Chip | Made from | Notes | Bench |
+|---|---|---|---|
+| 7428 | copy of 7402 | quad 2-input NOR buffer, same pinout | 256/256 (all inputs) |
+| 7437 | copy of 7400 | quad 2-input NAND buffer, same pinout | 256/256 |
+| 7438 | copy of 7403 | quad 2-input NAND buffer, open collector, same pinout | 256/256 |
+| 7440 | copy of 7420 | dual 4-input NAND buffer, same pinout | 256/256 |
+| 74132 | copy of 7400 | quad 2-input Schmitt NAND: gate input thresholds 3 V / 2 V, the values the library 7414 uses (the real LS132 is about 1.7 V / 0.9 V) | 256/256 (logic; hysteresis not benched) |
+| 7447 | copy of 7446 | BCD to 7-segment, open collector: same logic as the 7446 (the real chips differ only in output voltage rating, 15 V vs 30 V) | 26/26 (bench10, same test as the 7446) |
+| 74125 | new: 4 tristate Buffer components | quad bus buffer, one active-low enable per gate (`!1OE`..`!4OE`, bubbles on the logic symbol) | 256/256; negative control (74126 benched as 74125): 240/256 fail |
+| 74126 | new: 4 tristate Buffer components | as 74125 with active-high enables (`1OE`..`4OE`) | 256/256 |
+
+The buffer gates (7428, 7437, 7438, 7440) behave as the plain gates: SimulIDE outputs have no current limit, so the higher drive of the real chips makes no difference here. **User (2026-12-24):** 74125 and 74126 rearranged (saved by 2.1.0-RC1, enables kept, re-bench PASS 8/8); the other six checked in the GUI: OK. Pinouts were written from memory (standard pinouts: 7428 = 7402, 7437/7438/74132 = 7400, 7440 = 7420, 7447 = 7446; 74125/74126: 1 !1OE, 2 1A, 3 1Y, 4 !2OE, 5 2A, 6 2Y, 8 3Y, 9 3A, 10 !3OE, 11 4Y, 12 4A, 13 !4OE). Added to `74IC.xml` in numeric order.
+
 ---
 
 ## 5. Still to do
