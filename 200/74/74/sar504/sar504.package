@@ -1,0 +1,25 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="Package" width="5" height="16" background="" type="Logic" >
+
+    <pin type="" xpos="-8" ypos="8" angle="180" length="8" id="D" label="D" />
+    <pin type="" xpos="-8" ypos="16" angle="180" length="8" id="S" label="!S" />
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" id="CP" label=">Ck" />
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" id="E" label="!E" />
+    <pin type="" xpos="48" ypos="8" angle="0" length="8" id="DO" label="DO" />
+    <pin type="" xpos="48" ypos="16" angle="0" length="8" id="PQ0" label="Q0" />
+    <pin type="" xpos="48" ypos="24" angle="0" length="8" id="PQ1" label="Q1" />
+    <pin type="" xpos="48" ypos="32" angle="0" length="8" id="PQ2" label="Q2" />
+    <pin type="" xpos="48" ypos="40" angle="0" length="8" id="PQ3" label="Q3" />
+    <pin type="" xpos="48" ypos="48" angle="0" length="8" id="PQ4" label="Q4" />
+    <pin type="" xpos="48" ypos="56" angle="0" length="8" id="PQ5" label="Q5" />
+    <pin type="" xpos="48" ypos="64" angle="0" length="8" id="PQ6" label="Q6" />
+    <pin type="" xpos="48" ypos="72" angle="0" length="8" id="PQ7" label="Q7" />
+    <pin type="" xpos="48" ypos="80" angle="0" length="8" id="PQ8" label="Q8" />
+    <pin type="" xpos="48" ypos="88" angle="0" length="8" id="PQ9" label="Q9" />
+    <pin type="" xpos="48" ypos="96" angle="0" length="8" id="PQ10" label="Q10" />
+    <pin type="" xpos="48" ypos="104" angle="0" length="8" id="PQ11" label="Q11" />
+    <pin type="" xpos="48" ypos="112" angle="0" length="8" id="NQ" label="!Q11" />
+    <pin type="" xpos="48" ypos="120" angle="0" length="8" id="CC" label="!CC" />
+
+</packageB>

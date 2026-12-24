@@ -1,0 +1,8 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="sar502" core="scripted" script="sar502_core.as" >
+
+    <ioport name="PORTQ" pins="8" />
+
+    <ioport name="PORTC" pins="D,S,CP,DO,NQ,CC" />
+</iou>
