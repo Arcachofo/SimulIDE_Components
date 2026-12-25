@@ -30,7 +30,7 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-500,-372" rotation="0" hflip="-1" vflip="1" label="Tunnel-2" idLabPos="-85.325,-8.6877" labelrot="0" valLabPos="16,0" valLabRot="45" Name="Y2" IsBus="false" />
 
-<item itemtype="MuxAnalog" CircId="MuxAnalog-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-532,-396" rotation="0" hflip="1" vflip="1" label="MuxAnalog-14" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="3 _bits" Impedance="1 Ω" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-532,-396" rotation="0" hflip="1" vflip="1" label="MuxAnalog-14" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="3 _bits" Impedance="70 Ω" />
 
 <item itemtype="Connector" uid="Connector-15" startpinid="MuxAnalog-1-pinY2" endpinid="Tunnel-2-pin" pointList="-508,-372,-500,-372" />
 

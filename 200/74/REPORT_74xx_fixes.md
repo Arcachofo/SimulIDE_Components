@@ -360,6 +360,21 @@ Script chip `pll4046`, written from the TI CD74HC4046A datasheet (SCHS204J; pino
 
 Not modelled: the self-biasing SIGIN amplifier (small AC signals need full logic levels here), VCO nonlinearity near the supply rails, temperature, C1 changed while running (C1 is measured once at the start), C1A/C1B waveform (they stay low; the VCO timing is computed). VCC taken as 5 V. Pin labels shortened (user, 2026-12-24: the datasheet names made the DIP and logic symbol too wide): "OUT"/"IN" dropped (PCP, PC1, PC2, PC3, COMP, SIG, DEM), VCOOUT → VCO, VCOIN → VCOI; ids keep the datasheet names; logic symbol width 6 → 5. Re-bench PASS 4/4. Layout rearranged by the user (saved 2.1.0-RC1 rev 261222), re-bench PASS 4/4. Added to `74IC.xml`.
 
+
+### 4.11 744051, 744052, 744053: on-resistance (2026-12-25)
+
+Checked against the TI CD74HC4051/4052/4053 datasheet (SCHS122O): pinouts and function tables match (the 744053 keeps the Nexperia names S1/S2/S3 and nY0/nY1/nZ for TI's S0/S1/S2 and A/B/C channels; each Sn switches unit n). The switches (MuxAnalog) had `Impedance="1 Ω"`; the datasheet gives RON 70 Ω typical at VCC − VEE = 4.5 V (60 Ω at 6 V, 40 Ω at ±4.5 V), so all six MuxAnalog now use **70 Ω**.
+
+New analog bench `~/simulide_74xx_bugs/bench/gen/bench27.py` (built with the `simulide-circuit-files` / `simulide-headless-test` skills), re-bench with `regress_405x.sh` (PASS 3/3): each common pin driven with 5 V through 1 Ω, every channel pin loaded with 1 kΩ to ground and read; for every select and enable combination the ON channels must read 5·1000/1071 = 4.669 V (±10 mV) and all others 0 V. Expected values from the datasheet function tables.
+
+| Chip | Analog checks | 1 Ω version (negative control) | Digital bench (both directions, `regress_new64.sh`) |
+|---|---|---|---|
+| 744051 | 128/128 | 8 fails (4.990 V on the ON channel) | pass |
+| 744052 | 64/64 | 8 fails | pass |
+| 744053 | 96/96 | 24 fails | pass |
+
+Not modelled: VEE (negative analog supply; pin not connected, signals below GND pass anyway), RON variation with signal voltage and supply, break-before-make timing, OFF leakage. The 744067 still uses 1 Ω (744016: 150 Ω) and could get the same check against its datasheet.
+
 ---
 
 ## 5. Still to do

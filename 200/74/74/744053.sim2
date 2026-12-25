@@ -12,9 +12,9 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,-268" rotation="0" hflip="-1" vflip="1" idLabPos="-45.0935,-6.87684" labelrot="0" valLabPos="16,0" valLabRot="45" Name="1Y0" IsBus="false" />
 
-<item itemtype="MuxAnalog" CircId="MuxAnalog-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-276" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-276" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="70 Ω" />
 
-<item itemtype="MuxAnalog" CircId="MuxAnalog-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-228" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-228" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="70 Ω" />
 
 <item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-452,-204" rotation="0" hflip="1" vflip="1" idLabPos="-47,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="S2" IsBus="false" />
 
@@ -24,7 +24,7 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,-220" rotation="0" hflip="-1" vflip="1" idLabPos="-44.5714,-7.399" labelrot="0" valLabPos="16,0" valLabRot="45" Name="2Y0" IsBus="false" />
 
-<item itemtype="MuxAnalog" CircId="MuxAnalog-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-180" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-180" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-16" labelrot="0" valLabPos="0,0" valLabRot="0" Address_Bits="1 _bits" Impedance="70 Ω" />
 
 <item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-452,-156" rotation="0" hflip="1" vflip="1" idLabPos="-47,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="S3" IsBus="false" />
 
