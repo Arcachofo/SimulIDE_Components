@@ -373,7 +373,18 @@ New analog bench `~/simulide_74xx_bugs/bench/gen/bench27.py` (built with the `si
 | 744052 | 64/64 | 8 fails | pass |
 | 744053 | 96/96 | 24 fails | pass |
 
-Not modelled: VEE (negative analog supply; pin not connected, signals below GND pass anyway), RON variation with signal voltage and supply, break-before-make timing, OFF leakage. The 744067 still uses 1 Ω (744016: 150 Ω) and could get the same check against its datasheet.
+Not modelled: VEE (negative analog supply; pin not connected, signals below GND pass anyway), RON variation with signal voltage and supply, break-before-make timing, OFF leakage.
+
+### 4.12 744067, 744016: on-resistance (2026-12-26)
+
+Same check as 4.11, against TI CD74HC4067 (SCHS209D) and CD74HC4016 (SCHS199C): pinouts match the datasheets. The value used is the same as for the 4051 family: typical RON at VCC 4.5 V with the signal at VCC or GND (the datasheets also give a typical over the whole signal range, VCC to GND: 90 Ω and 85 Ω).
+
+| Chip | Was | Datasheet (typ, 4.5 V) | Now | Analog checks (bench27) | Old value (negative control) | Digital bench (`regress_new64.sh`) |
+|---|---|---|---|---|---|---|
+| 744067 | 1 Ω | 70 Ω | **70 Ω** | 512/512 (16 selects × !E, 16 channels) | 16 fails (4.990 V on the ON channel) | pass |
+| 744016 | 150 Ω | 45 Ω | **45 Ω** | 64/64 (16 En combinations, 4 switches) | 32 fails (4.344 V instead of 4.780 V) | pass |
+
+bench27 now covers all five analog switch chips; `regress_405x.sh` prints PASS 5/5. With the 744066 (30 Ω, section 4.9, bench24) every analog switch in the library has its datasheet on-resistance.
 
 ---
 
