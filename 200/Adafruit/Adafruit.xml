@@ -1,0 +1,11 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+  <itemset category="Micro/Adafruit" type="Subcircuit" folder="Adafruit" icon="subc.png" >
+    <item name="358"  info="1.8&quot; 128x160 TFT ST7735 + microSD breakout" ></item>
+    <item name="1480"  info="2.2&quot; 240x320 TFT ILI9341 + microSD breakout" ></item>
+    <item name="4310"  info="240x320 TFT ST7789 + microSD breakout" ></item>
+    <item name="4383"  info="1.14&quot; 240x135 TFT ST7789 + microSD breakout" ></item>
+    <item name="1651"  info="2.8&quot; TFT touch shield for Arduino: ILI9341, microSD, TSC2007 resistive touch" ></item>
+  </itemset>
+</itemlib>
