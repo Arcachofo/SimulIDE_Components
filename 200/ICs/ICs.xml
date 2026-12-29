@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+  <itemset category="Other ICs" icon="ic2.png"/>
+
+  <itemset category="Other ICs/Touch" type="Subcircuit" folder="ICs">
+    <item name="TSC2007"  info="4-wire resistive touch screen controller, I2C" ></item>
+  </itemset>
+</itemlib>

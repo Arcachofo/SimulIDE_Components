@@ -1,0 +1,10 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="tsc2007_core" core="scripted" script="tsc2007_core.as" >
+    <ioport name="PORTA" pins="A0,A1" />
+    <ioport name="PORTT" pins="XP,YP,XN,YN" />
+    <ioport name="PORTI" pins="SCL,SDA,IRQ,AUX" />
+    <ioport name="PORTV" pins="VDD" />
+
+    <twi name="twi" pins="SDA,SCL" />
+</iou>
