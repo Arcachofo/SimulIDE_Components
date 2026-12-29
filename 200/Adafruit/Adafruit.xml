@@ -7,5 +7,7 @@
     <item name="4310"  info="240x320 TFT ST7789 + microSD breakout" ></item>
     <item name="4383"  info="1.14&quot; 240x135 TFT ST7789 + microSD breakout" ></item>
     <item name="1651"  info="2.8&quot; TFT touch shield for Arduino: ILI9341, microSD, TSC2007 resistive touch" ></item>
+    <item name="3533"  info="0.96&quot; 160x80 TFT ST7735 + microSD breakout" ></item>
+    <item name="3787"  info="1.54&quot; 240x240 TFT ST7789 + microSD breakout" ></item>
   </itemset>
 </itemlib>
