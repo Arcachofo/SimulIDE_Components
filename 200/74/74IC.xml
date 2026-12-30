@@ -227,6 +227,7 @@
     <item name="74390"  info="dual 4-bit decade counter" ></item>
     <item name="74393"  info="dual 4-bit binary counter, asynchronous clear" ></item>
     <item name="74395"  info="4-bit shift register, parallel load, three-state outputs" ></item>
+    <item name="74423"  info="dual retriggerable monostable, no trigger via clear" ></item>
     <item name="74425"  info="quad bus buffers, 3-state outputs, active-low enables" ></item>
     <item name="74426"  info="quad bus buffers, 3-state outputs, active-high enables" ></item>
     <item name="74445"  info="BCD to decimal decoder/driver, open-collector outputs" ></item>
@@ -287,6 +288,7 @@
     <item name="74697"  info="synchronous up/down binary counter, output register, 3-state multiplexed outputs, direct clear" ></item>
     <item name="74698"  info="synchronous up/down decade counter, output register, 3-state multiplexed outputs, synchronous clear" ></item>
     <item name="74699"  info="synchronous up/down binary counter, output register, 3-state multiplexed outputs, synchronous clear" ></item>
+    <item name="744002"  info="dual 4-input NOR gate" ></item>
   </itemset>
     
   <itemset category="7400 Series/2000-up" type="Subcircuit" folder="74">
@@ -298,12 +300,15 @@
     <item name="744028"  info="BCD to decimal decoder" ></item>
     <item name="744040"  info="12-stage binary ripple counter" ></item>
     <item name="744046"  info="phase-locked loop with VCO" ></item>
+    <item name="744049"  info="hex inverting buffer" ></item>
+    <item name="744050"  info="hex buffer" ></item>
     <item name="744051"  info="high-speed 8-channel analog multiplexer/demultiplexer " ></item>
     <item name="744052"  info="dual 4-channel analog multiplexer/demultiplexer " ></item>
     <item name="744053"  info="triple 2-channel analog multiplexer/demultiplexer " ></item>
     <item name="744060"  info="14-stage binary ripple counter with oscillator" ></item>
     <item name="744066"  info="quad bilateral analog switch" ></item>
     <item name="744067"  info="high-speed 16-channel analog multiplexer/demultiplexer " ></item>
+    <item name="744075"  info="triple 3-input OR gate" ></item>
     <item name="744094"  info="8-bit three-state shift register/latch" ></item>
     <item name="744510"  info="BCD decade up/down counter" ></item>
     <item name="744511"  info="BCD to 7-segment decoder" ></item>
@@ -311,7 +316,9 @@
     <item name="744515"  info="4-to-16 line decoder/demultiplexer with input latches; inverting" ></item>
     <item name="744518"  info="dual 4-bit synchronous decade counter" ></item>
     <item name="744520"  info="dual 4-bit synchronous binary counter" ></item>
+    <item name="744538"  info="dual retriggerable precision monostable" ></item>
     <item name="744543"  info="BCD to 7-segment latch/decoder/driver for LCDs" ></item>
+    <item name="747266"  info="quad 2-input XNOR gate" ></item>
     <item name="7440102" info=" presettable synchronous 2-decade BCD down counter" ></item>
     <item name="7440103" info=" presettable 8-bit synchronous down counter " ></item>
   </itemset>
