@@ -6,11 +6,20 @@
   <itemset category="CD4000 Series/4000-4099" type="Subcircuit" folder="CD">
     <item name="CD4001"  info="quad 2-input NOR gate" ></item>
     <item name="CD4011"  info="quad 2-input NAND gate" ></item>
+    <item name="CD4012"  info="dual 4-input NAND gate" ></item>
+    <item name="CD4023"  info="triple 3-input NAND gate" ></item>
+    <item name="CD4025"  info="triple 3-input NOR gate" ></item>
+    <item name="CD4068"  info="8-input NAND/AND gate" ></item>
     <item name="CD4069"  info="hex inverter" ></item>
     <item name="CD4070"  info="quad 2-input XOR gate" ></item>
     <item name="CD4071"  info="quad 2-input OR gate" ></item>
+    <item name="CD4072"  info="dual 4-input OR gate" ></item>
+    <item name="CD4073"  info="triple 3-input AND gate" ></item>
+    <item name="CD4075"  info="triple 3-input OR gate" ></item>
     <item name="CD4077"  info="quad 2-input XNOR gate" ></item>
+    <item name="CD4078"  info="8-input NOR/OR gate" ></item>
     <item name="CD4081"  info="quad 2-input AND gate" ></item>
+    <item name="CD4082"  info="dual 4-input AND gate" ></item>
     <item name="CD4093"  info="quad 2-input NAND Schmitt trigger" ></item>
   </itemset>
 

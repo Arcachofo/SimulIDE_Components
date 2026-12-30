@@ -9,6 +9,8 @@
   </itemset>
 
   <itemset category="Analog ICs/Comparators" type="Subcircuit" folder="Analog">
+    <item name="LM339"  info="quad comparator, open collector" ></item>
+    <item name="LM393"  info="dual comparator, open collector" ></item>
   </itemset>
 
   <itemset category="Analog ICs/Timers" type="Subcircuit" folder="Analog">

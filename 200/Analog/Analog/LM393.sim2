@@ -1,0 +1,35 @@
+<circuit version="2.1.0-RC1" rev="261220" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Package" CircId="Package-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-160,-96" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="1.7028,-15.1757" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="5" Name="LM393" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=OUT1; label=O1&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=IN1N; label=1-&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=IN1+; label=1+&#xa;Pin; type=nc; xpos=-8; ypos=32; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=IN2+; label=2+&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=IN2N; label=2-&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=OUT2; label=O2&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=VCC; label=Vcc&#xa;" />
+
+<item itemtype="Package" CircId="Package-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-240,-96" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-16.7028,-16.3514" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="9" Name="LM393" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=IN1+; label=1+&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=IN1N; label=1-&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=IN2+; label=2+&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=IN2N; label=2-&#xa;Pin; type=nc; xpos=-8; ypos=56; angle=180; length=8; space=0; id=VCC; label=Vcc&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=OUT1; label=O1&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=OUT2; label=O2&#xa;" />
+
+<item itemtype="Comparator" CircId="Comparator-1" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-48" rotation="0" hflip="1" vflip="1" label="Comparator-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Open_Collector="true" Out_Imped="37.5 Ω" />
+
+<item itemtype="Comparator" CircId="Comparator-2" mainComp="false" Show_id="false" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Comparator-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Open_Collector="true" Out_Imped="37.5 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,-56" rotation="0" hflip="1" vflip="1" label="Tunnel-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="IN1+" />
+
+<item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,-40" rotation="0" hflip="1" vflip="1" label="Tunnel-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="IN1N" />
+
+<item itemtype="Tunnel" CircId="Tunnel-3" mainComp="false" Show_id="false" Show_Val="false" Pos="56,-48" rotation="0" hflip="-1" vflip="1" label="Tunnel-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="OUT1" />
+
+<item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,-8" rotation="0" hflip="1" vflip="1" label="Tunnel-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="IN2+" />
+
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-56,8" rotation="0" hflip="1" vflip="1" label="Tunnel-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="IN2N" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="56,0" rotation="0" hflip="-1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="OUT2" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Tunnel-1-pin" endpinid="Comparator-1-in0" pointList="-56,-56,-24,-56" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Tunnel-2-pin" endpinid="Comparator-1-in1" pointList="-56,-40,-24,-40" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Tunnel-3-pin" endpinid="Comparator-1-out" pointList="56,-48,24,-48" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Tunnel-4-pin" endpinid="Comparator-2-in0" pointList="-56,-8,-24,-8" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Tunnel-5-pin" endpinid="Comparator-2-in1" pointList="-56,8,-24,8" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Tunnel-6-pin" endpinid="Comparator-2-out" pointList="56,0,24,0" />
+
+</circuit>
