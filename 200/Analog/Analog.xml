@@ -1,0 +1,23 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+  <itemset category="Active/Analog ICs" icon="ic2.png"/>
+
+  <itemset category="Analog ICs/Op-Amps" type="Subcircuit" folder="Analog">
+    <item name="LM358"  info="dual operational amplifier" ></item>
+    <item name="LM324"  info="quad operational amplifier" ></item>
+  </itemset>
+
+  <itemset category="Analog ICs/Comparators" type="Subcircuit" folder="Analog">
+  </itemset>
+
+  <itemset category="Analog ICs/Timers" type="Subcircuit" folder="Analog">
+  </itemset>
+
+  <itemset category="Analog ICs/Drivers" type="Subcircuit" folder="Analog">
+    <item name="ULN2003"  info="7 Darlington transistor array, clamp diodes" ></item>
+  </itemset>
+
+  <itemset category="Analog ICs/Optocouplers" type="Subcircuit" folder="Analog">
+  </itemset>
+</itemlib>
