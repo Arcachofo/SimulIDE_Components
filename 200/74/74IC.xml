@@ -96,6 +96,7 @@
     <item name="74113"  info="dual J-K negative-edge-triggered flip-flop, preset" ></item>
     <item name="74114"  info="dual J-K negative-edge-triggered flip-flop, preset, shared clock and clear" ></item>
     <item name="74115"  info="dual J-K master-slave flip-flop, data lockout, reset" ></item>
+    <item name="74116"  info="dual 4-bit latch, clear" ></item>
     <item name="74121"  info="monostable multivibrator " ></item>
     <item name="74122"  info="retriggerable monostable multivibrator, clear, internal timing resistor" ></item>
     <item name="74123"  info="dual retriggerable monostable multivibrator, clear" ></item>
@@ -168,15 +169,18 @@
     <item name="74248"  info="BCD to 7-segment decoder/driver" ></item>
     <item name="74249"  info="BCD to 7-segment decoder/driver" ></item>
     <item name="74251"  info="8-line to 1-line data selector/multiplexer, complementary outputs" ></item>
+    <item name="74253"  info="dual 4-line to 1-line data selector/multiplexer, 3-state outputs" ></item>
     <item name="74257"  info="quad 2-line to 1-line data selector/multiplexer, non-inverting outputs" ></item>
     <item name="74258"  info="quad 2-line to 1-line data selector/multiplexer, inverting outputs" ></item>
     <item name="74259"  info="8-bit bit addressable input latch with clr" ></item>
+    <item name="74266"  info="quad 2-input XNOR gate, open-collector outputs" ></item>
     <item name="74273"  info="8-bit register, asynchronous clear" ></item>
     <item name="74276"  info="quadruple J-!K flip-flops with !set, !reset" ></item>
     <item name="74279"  info="quadruple Set-Reset latch" ></item>
     <item name="74280"  info="9-bit ODD/EVEN parity generator/checker" ></item>
     <item name="74283"  info="4-bit binary full adder (has carry in function) " ></item>
     <item name="74289"  info="64-Bit Random Access Memory (16x4)" ></item>
+    <item name="74290"  info="decade counter (divide-by-2 and divide-by-5), corner power pins" ></item>
     <item name="74295"  info="4-bit bidirectional shift register" ></item>
     <item name="74298"  info="quad 2-input multiplexer, storage" ></item>
     <item name="74299"  info="8-bit bidirectional universal shift/storage register" ></item>
