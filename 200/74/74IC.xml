@@ -23,6 +23,7 @@
     <item name="7416"  info="hex inverter buffer/driver, open-collector high-voltage outputs" ></item>
     <item name="7417"  info="hex buffer/driver, open-collector high-voltage outputs" ></item>
     <item name="7418"  info="dual 4-input NAND gate, Schmitt trigger" ></item>
+    <item name="7419"  info="hex Schmitt-trigger inverters" ></item>
     <item name="7420"  info="dual 4-input NAND gate" ></item>
     <item name="7421"  info="dual 4-input AND gate" ></item>
     <item name="7422"  info="dual 4-input NAND gate, open-collector" ></item>
@@ -110,6 +111,8 @@
     <item name="74126"  info="quad bus buffer, 3-state outputs, active-high enables" ></item>
     <item name="74132"  info="quad 2-input NAND gate, Schmitt trigger" ></item>
     <item name="74133"  info="13-input NAND gate" ></item>
+    <item name="74134"  info="12-input NAND gate, 3-state output" ></item>
+    <item name="74135"  info="quad exclusive-OR/NOR gates" ></item>
     <item name="74136"  info="quad 2-input XOR gate, open-collector outputs" ></item>
     <item name="74137"  info="3-to-8 line decoder/demultiplexer, address latch, inverting outputs" ></item>
     <item name="74138"  info="3-to-8 line decoder/demultiplexer, inverting outputs" ></item>
@@ -185,6 +188,7 @@
     <item name="74259"  info="8-bit bit addressable input latch with clr" ></item>
     <item name="74260"  info="dual 5-input NOR gate" ></item>
     <item name="74266"  info="quad 2-input XNOR gate, open-collector outputs" ></item>
+    <item name="74268"  info="hex D-type transparent latches, 3-state outputs" ></item>
     <item name="74273"  info="8-bit register, asynchronous clear" ></item>
     <item name="74276"  info="quadruple J-!K flip-flops with !set, !reset" ></item>
     <item name="74279"  info="quadruple Set-Reset latch" ></item>
@@ -198,6 +202,7 @@
     <item name="74299"  info="8-bit bidirectional universal shift/storage register" ></item>
     <item name="74301"  info="256-Bit Random Access Memory with Open Colector Outputs (256x1)" ></item>
     <item name="74323"  info="8-bit bidirectional universal shift/storage register, synchronous clear" ></item>
+    <item name="74347"  info="BCD to 7-segment decoder/driver, open-collector outputs" ></item>
     <item name="74348"  info="8-line to 3-line priority encoder, 3-state outputs" ></item>
     <item name="74352"  info="dual 4-line to 1-line data selectors/multiplexers, inverting outputs" ></item>
     <item name="74353"  info="dual 4-line to 1-line data selectors/multiplexers, inverting outputs" ></item>
@@ -222,7 +227,10 @@
     <item name="74390"  info="dual 4-bit decade counter" ></item>
     <item name="74393"  info="dual 4-bit binary counter, asynchronous clear" ></item>
     <item name="74395"  info="4-bit shift register, parallel load, three-state outputs" ></item>
+    <item name="74425"  info="quad bus buffers, 3-state outputs, active-low enables" ></item>
+    <item name="74426"  info="quad bus buffers, 3-state outputs, active-high enables" ></item>
     <item name="74445"  info="BCD to decimal decoder/driver, open-collector outputs" ></item>
+    <item name="74447"  info="BCD to 7-segment decoder/driver, open-collector outputs" ></item>
     <item name="74465"  info="octal buffer, 3-state outputs, two-input enable" ></item>
     <item name="74466"  info="octal inverting buffer, 3-state outputs, two-input enable" ></item>
     <item name="74467"  info="octal buffer, 3-state outputs, two 4-bit enables" ></item>
@@ -248,10 +256,17 @@
     <item name="74597"  info="8-bit shift register with input storage register" ></item>
     <item name="74598"  info="8-bit shift register, input latches, 3-state I/O, data select, clock enable" ></item>
     <item name="74599"  info="8-bit shift register, output latches with clear, open-collector outputs" ></item>
+    <item name="74620"  info="octal bus transceiver, 3-state, inverting, two enables" ></item>
+    <item name="74621"  info="octal bus transceiver, open-collector, true, two enables" ></item>
+    <item name="74622"  info="octal bus transceiver, open-collector, inverting, two enables" ></item>
+    <item name="74623"  info="octal bus transceiver, 3-state, true, two enables" ></item>
+    <item name="74638"  info="octal bus transceiver, inverting, open-collector A outputs, 3-state B outputs" ></item>
+    <item name="74639"  info="octal bus transceiver, true, open-collector A outputs, 3-state B outputs" ></item>
     <item name="74640"  info="octal bus transceiver, inverting outputs" ></item>
     <item name="74641"  info="octal bus transceiver, non-inverting outputs" ></item>
     <item name="74642"  info="octal bus transceiver, inverting outputs" ></item>
     <item name="74643"  info="octal bus transceiver, true and inverting, three-state" ></item>
+    <item name="74644"  info="octal bus transceiver, true and inverting, open-collector outputs" ></item>
     <item name="74645"  info="octal bus transceiver, non-inverting outputs" ></item>
     <item name="74668"  info="synchronous 4-bit up/down decade counter" ></item>
     <item name="74669"  info="synchronous 4-bit up/down binary counter" ></item>
