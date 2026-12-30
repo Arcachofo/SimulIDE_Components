@@ -20,6 +20,8 @@
     <item name="7413"  info="dual 4-input NAND gate, Schmitt trigger" ></item>
     <item name="7414"  info="hex inverter gate, Schmitt trigger" ></item>
     <item name="7415"  info="triple 3-input AND gate, open-collector" ></item>
+    <item name="7416"  info="hex inverter buffer/driver, open-collector high-voltage outputs" ></item>
+    <item name="7417"  info="hex buffer/driver, open-collector high-voltage outputs" ></item>
     <item name="7418"  info="dual 4-input NAND gate, Schmitt trigger" ></item>
     <item name="7420"  info="dual 4-input NAND gate" ></item>
     <item name="7421"  info="dual 4-input AND gate" ></item>
@@ -37,6 +39,7 @@
     <item name="7436"  info="quad 2-input NOR gate" ></item>
     <item name="7437"  info="quad 2-input NAND buffer" ></item>
     <item name="7438"  info="quad 2-input NAND buffer, open-collector" ></item>
+    <item name="7439"  info="quad 2-input NAND buffer, open-collector outputs" ></item>
     <item name="7440"  info="dual 4-input NAND buffer" ></item>
     <item name="7442"  info="BCD to decimal decoder" ></item>
     <item name="7445"  info="BCD to decimal decoder, open-collector" ></item>
@@ -89,6 +92,7 @@
     <item name="74105"  info="J-K master-slave flip-flop, J2 and K2 inverted" ></item>
     <item name="74106"  info="dual J-K negative-edge-triggered flip-flop, preset and clear" ></item>
     <item name="74107"  info="dual J-K flip-flop, clear" ></item>
+    <item name="74108"  info="dual J-K negative-edge-triggered flip-flop, preset, common clear and clock" ></item>
     <item name="74109"  info="dual J-NotK positive-edge-triggered flip-flop, clear and preset" ></item>
     <item name="74110"  info="AND-gated J-K master-slave flip-flop, data lockout " ></item>
     <item name="74111"  info="dual J-K master-slave flip-flop, data lockout, reset, set" ></item>
@@ -103,6 +107,8 @@
     <item name="74125"  info="quad bus buffer, 3-state outputs, active-low enables" ></item>
     <item name="74126"  info="quad bus buffer, 3-state outputs, active-high enables" ></item>
     <item name="74132"  info="quad 2-input NAND gate, Schmitt trigger" ></item>
+    <item name="74133"  info="13-input NAND gate" ></item>
+    <item name="74136"  info="quad 2-input XOR gate, open-collector outputs" ></item>
     <item name="74137"  info="3-to-8 line decoder/demultiplexer, address latch, inverting outputs" ></item>
     <item name="74138"  info="3-to-8 line decoder/demultiplexer, inverting outputs" ></item>
     <item name="74139"  info="dual 2-to-4 line decoder/demultiplexer, inverting outputs" ></item>
@@ -161,11 +167,13 @@
     <item name="74221"  info="dual monostable multivibrator, Schmitt-trigger input, clear" ></item>
     <item name="74238"  info="3-to-8 line decoder/demultiplexer, active high outputs" ></item>
     <item name="74240"  info="octal (2*4 bit) buffers/drivers with tristate outputs" ></item>
+    <item name="74241"  info="octal buffer/line driver, 3-state outputs, complementary enables" ></item>
     <item name="74242"  info="quad bus transceiver, inverting outputs" ></item>
     <item name="74243"  info="quad bus transceiver, non-inverting outputs" ></item>
     <item name="74244"  info="octal (2*4 bit) buffers/line drivers with tristate outputs" ></item>
     <item name="74245"  info="octal bus transceiver, non-inverting outputs" ></item>
     <item name="74246"  info="BCD to 7-segment decoder/driver" ></item>
+    <item name="74247"  info="BCD to 7-segment decoder/driver, open-collector outputs" ></item>
     <item name="74248"  info="BCD to 7-segment decoder/driver" ></item>
     <item name="74249"  info="BCD to 7-segment decoder/driver" ></item>
     <item name="74251"  info="8-line to 1-line data selector/multiplexer, complementary outputs" ></item>
@@ -173,6 +181,7 @@
     <item name="74257"  info="quad 2-line to 1-line data selector/multiplexer, non-inverting outputs" ></item>
     <item name="74258"  info="quad 2-line to 1-line data selector/multiplexer, inverting outputs" ></item>
     <item name="74259"  info="8-bit bit addressable input latch with clr" ></item>
+    <item name="74260"  info="dual 5-input NOR gate" ></item>
     <item name="74266"  info="quad 2-input XNOR gate, open-collector outputs" ></item>
     <item name="74273"  info="8-bit register, asynchronous clear" ></item>
     <item name="74276"  info="quadruple J-!K flip-flops with !set, !reset" ></item>
@@ -181,11 +190,13 @@
     <item name="74283"  info="4-bit binary full adder (has carry in function) " ></item>
     <item name="74289"  info="64-Bit Random Access Memory (16x4)" ></item>
     <item name="74290"  info="decade counter (divide-by-2 and divide-by-5), corner power pins" ></item>
+    <item name="74293"  info="4-bit binary counter (divide-by-2 and divide-by-8), corner power pins" ></item>
     <item name="74295"  info="4-bit bidirectional shift register" ></item>
     <item name="74298"  info="quad 2-input multiplexer, storage" ></item>
     <item name="74299"  info="8-bit bidirectional universal shift/storage register" ></item>
     <item name="74301"  info="256-Bit Random Access Memory with Open Colector Outputs (256x1)" ></item>
     <item name="74323"  info="8-bit bidirectional universal shift/storage register, synchronous clear" ></item>
+    <item name="74348"  info="8-line to 3-line priority encoder, 3-state outputs" ></item>
     <item name="74352"  info="dual 4-line to 1-line data selectors/multiplexers, inverting outputs" ></item>
     <item name="74353"  info="dual 4-line to 1-line data selectors/multiplexers, inverting outputs" ></item>
     <item name="74354"  info="8-line to 1-line data selector/multiplexer, transparent registers" ></item>
@@ -205,6 +216,7 @@
     <item name="74379"  info="quad D-type flip-flop, clock enable, complementary outputs" ></item>
     <item name="74381"  info="4-bit arithmetic logic unit / function generator, P and G outputs" ></item>
     <item name="74382"  info="4-bit arithmetic logic unit / function generator, ripple carry and overflow" ></item>
+    <item name="74386"  info="quad 2-input XOR gate" ></item>
     <item name="74390"  info="dual 4-bit decade counter" ></item>
     <item name="74393"  info="dual 4-bit binary counter, asynchronous clear" ></item>
     <item name="74395"  info="4-bit shift register, parallel load, three-state outputs" ></item>
