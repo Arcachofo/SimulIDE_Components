@@ -1,0 +1,75 @@
+<circuit version="2.1.0-RC1" rev="261220" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Package" CircId="Package-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-160,-96" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="1.7028,-15.1757" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="8" Name="NE556" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=1DISCH; label=1D&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1THRES; label=1Th&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=1CONT; label=1CV&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=1RESET; label=1R&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=1OUT; label=1O&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=1TRIG; label=1Tr&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=2TRIG; label=2Tr&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=2OUT; label=2O&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=2RESET; label=2R&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=2CONT; label=2CV&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=2THRES; label=2Th&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=2DISCH; label=2D&#xa;Pin; type=; xpos=40; ypos=8; angle=0; length=8; space=0; id=VCC; label=VCC&#xa;" />
+
+<item itemtype="Package" CircId="Package-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-240,-96" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="-16.7028,-16.3514" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="Logic" Width="4" Height="13" Name="NE556" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=1TRIG; label=1Tr&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=1THRES; label=1Th&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=1RESET; label=1R&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=1CONT; label=1CV&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=2TRIG; label=2Tr&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=2THRES; label=2Th&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=2RESET; label=2R&#xa;Pin; type=; xpos=-8; ypos=72; angle=180; length=8; space=0; id=2CONT; label=2CV&#xa;Pin; type=; xpos=-8; ypos=88; angle=180; length=8; space=0; id=VCC; label=VCC&#xa;Pin; type=; xpos=-8; ypos=96; angle=180; length=8; space=0; id=GND; label=Gnd&#xa;Pin; type=; xpos=40; ypos=8; angle=0; length=8; space=0; id=1OUT; label=1O&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=1DISCH; label=1D&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=2OUT; label=2O&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=2DISCH; label=2D&#xa;" />
+
+<item itemtype="Lm555" CircId="Lm555-1" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-80" rotation="0" hflip="1" vflip="1" label="Lm555-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Lm555" CircId="Lm555-2" mainComp="false" Show_id="false" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Lm555-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,-72" rotation="0" hflip="1" vflip="1" label="Tunnel-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,-64" rotation="0" hflip="1" vflip="1" label="Tunnel-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1TRIG" />
+
+<item itemtype="Tunnel" CircId="Tunnel-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,-56" rotation="0" hflip="1" vflip="1" label="Tunnel-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1OUT" />
+
+<item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,-48" rotation="0" hflip="1" vflip="1" label="Tunnel-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1RESET" />
+
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-48" rotation="0" hflip="-1" vflip="1" label="Tunnel-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1CONT" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-56" rotation="0" hflip="-1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1THRES" />
+
+<item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-64" rotation="0" hflip="-1" vflip="1" label="Tunnel-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="1DISCH" />
+
+<item itemtype="Tunnel" CircId="Tunnel-8" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-72" rotation="0" hflip="-1" vflip="1" label="Tunnel-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="VCC" />
+
+<item itemtype="Tunnel" CircId="Tunnel-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,8" rotation="0" hflip="1" vflip="1" label="Tunnel-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,16" rotation="0" hflip="1" vflip="1" label="Tunnel-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2TRIG" />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,24" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2OUT" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-32,32" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2RESET" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="64,32" rotation="0" hflip="-1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2CONT" />
+
+<item itemtype="Tunnel" CircId="Tunnel-14" mainComp="false" Show_id="false" Show_Val="false" Pos="64,24" rotation="0" hflip="-1" vflip="1" label="Tunnel-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2THRES" />
+
+<item itemtype="Tunnel" CircId="Tunnel-15" mainComp="false" Show_id="false" Show_Val="false" Pos="64,16" rotation="0" hflip="-1" vflip="1" label="Tunnel-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="2DISCH" />
+
+<item itemtype="Tunnel" CircId="Tunnel-16" mainComp="false" Show_id="false" Show_Val="false" Pos="64,8" rotation="0" hflip="-1" vflip="1" label="Tunnel-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="VCC" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Tunnel-1-pin" endpinid="Lm555-1-ePin0" pointList="-32,-72,-8,-72" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Tunnel-2-pin" endpinid="Lm555-1-ePin1" pointList="-32,-64,-8,-64" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Tunnel-3-pin" endpinid="Lm555-1-ePin2" pointList="-32,-56,-8,-56" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Tunnel-4-pin" endpinid="Lm555-1-ePin3" pointList="-32,-48,-8,-48" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="Tunnel-5-pin" endpinid="Lm555-1-ePin4" pointList="64,-48,40,-48" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Tunnel-6-pin" endpinid="Lm555-1-ePin5" pointList="64,-56,40,-56" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Tunnel-7-pin" endpinid="Lm555-1-ePin6" pointList="64,-64,40,-64" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Tunnel-8-pin" endpinid="Lm555-1-ePin7" pointList="64,-72,40,-72" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Tunnel-9-pin" endpinid="Lm555-2-ePin0" pointList="-32,8,-8,8" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Tunnel-10-pin" endpinid="Lm555-2-ePin1" pointList="-32,16,-8,16" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Tunnel-11-pin" endpinid="Lm555-2-ePin2" pointList="-32,24,-8,24" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Tunnel-12-pin" endpinid="Lm555-2-ePin3" pointList="-32,32,-8,32" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Tunnel-13-pin" endpinid="Lm555-2-ePin4" pointList="64,32,40,32" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="Tunnel-14-pin" endpinid="Lm555-2-ePin5" pointList="64,24,40,24" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Tunnel-15-pin" endpinid="Lm555-2-ePin6" pointList="64,16,40,16" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Tunnel-16-pin" endpinid="Lm555-2-ePin7" pointList="64,8,40,8" />
+
+</circuit>

@@ -14,6 +14,7 @@
   </itemset>
 
   <itemset category="Analog ICs/Timers" type="Subcircuit" folder="Analog">
+    <item name="NE556"  info="dual timer" ></item>
   </itemset>
 
   <itemset category="Analog ICs/Drivers" type="Subcircuit" folder="Analog">

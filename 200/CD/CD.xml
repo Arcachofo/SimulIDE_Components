@@ -7,8 +7,16 @@
     <item name="CD4001"  info="quad 2-input NOR gate" ></item>
     <item name="CD4011"  info="quad 2-input NAND gate" ></item>
     <item name="CD4012"  info="dual 4-input NAND gate" ></item>
+    <item name="CD4013"  info="dual D flip-flop, set and reset" ></item>
+    <item name="CD4017"  info="decade counter with 10 decoded outputs" ></item>
     <item name="CD4023"  info="triple 3-input NAND gate" ></item>
     <item name="CD4025"  info="triple 3-input NOR gate" ></item>
+    <item name="CD4040"  info="12-stage ripple-carry binary counter" ></item>
+    <item name="CD4051"  info="8-channel analog multiplexer/demultiplexer" ></item>
+    <item name="CD4052"  info="dual 4-channel analog multiplexer/demultiplexer" ></item>
+    <item name="CD4053"  info="triple 2-channel analog multiplexer/demultiplexer" ></item>
+    <item name="CD4060"  info="14-stage ripple-carry binary counter and oscillator" ></item>
+    <item name="CD4066"  info="quad bilateral switch" ></item>
     <item name="CD4068"  info="8-input NAND/AND gate" ></item>
     <item name="CD4069"  info="hex inverter" ></item>
     <item name="CD4070"  info="quad 2-input XOR gate" ></item>
