@@ -220,6 +220,11 @@
     <item name="74390"  info="dual 4-bit decade counter" ></item>
     <item name="74393"  info="dual 4-bit binary counter, asynchronous clear" ></item>
     <item name="74395"  info="4-bit shift register, parallel load, three-state outputs" ></item>
+    <item name="74445"  info="BCD to decimal decoder/driver, open-collector outputs" ></item>
+    <item name="74465"  info="octal buffer, 3-state outputs, two-input enable" ></item>
+    <item name="74466"  info="octal inverting buffer, 3-state outputs, two-input enable" ></item>
+    <item name="74467"  info="octal buffer, 3-state outputs, two 4-bit enables" ></item>
+    <item name="74468"  info="octal inverting buffer, 3-state outputs, two 4-bit enables" ></item>
     <item name="74490"  info="dual 4-bit decade counter, set to 9 and clear" ></item>
     <item name="74502"  info="8-bit successive approximation register" ></item>
     <item name="74503"  info="8-bit successive approximation register, expandable" ></item>
@@ -236,16 +241,25 @@
     <item name="74593"  info="8-bit binary counter, parallel 3-state, input registers" ></item>
     <item name="74594"  info="8-bit shift register with output register" ></item>
     <item name="74595"  info="8-bit shift registers, output latches, parallel outputs" ></item>
+    <item name="74596"  info="8-bit shift register, output latches, open-collector outputs" ></item>
     <item name="74597"  info="8-bit shift register with input storage register" ></item>
+    <item name="74599"  info="8-bit shift register, output latches with clear, open-collector outputs" ></item>
     <item name="74640"  info="octal bus transceiver, inverting outputs" ></item>
     <item name="74641"  info="octal bus transceiver, non-inverting outputs" ></item>
     <item name="74642"  info="octal bus transceiver, inverting outputs" ></item>
     <item name="74643"  info="octal bus transceiver, true and inverting, three-state" ></item>
     <item name="74645"  info="octal bus transceiver, non-inverting outputs" ></item>
+    <item name="74668"  info="synchronous 4-bit up/down decade counter" ></item>
+    <item name="74669"  info="synchronous 4-bit up/down binary counter" ></item>
     <item name="74670"  info="4 x 4 register file, three-state outputs" ></item>
     <item name="74682"  info="8-bit magnitude comparator" ></item>
+    <item name="74683"  info="8-bit magnitude comparator, P=Q and P>Q, open-collector outputs, pull-ups" ></item>
     <item name="74684"  info="8-bit magnitude comparator" ></item>
+    <item name="74685"  info="8-bit magnitude comparator, P=Q and P>Q, open-collector outputs" ></item>
+    <item name="74686"  info="8-bit magnitude comparator, P=Q and P>Q, enables" ></item>
+    <item name="74687"  info="8-bit magnitude comparator, P=Q and P>Q, enables, open-collector outputs" ></item>
     <item name="74688"  info="8-bit magnitude comparator, enable" ></item>
+    <item name="74689"  info="8-bit identity comparator, enable, open-collector output" ></item>
   </itemset>
     
   <itemset category="7400 Series/2000-up" type="Subcircuit" folder="74">
