@@ -38,13 +38,10 @@
 
 <item itemtype="Tunnel" CircId="Fixed Volt.-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-160" rotation="0" hflip="1" vflip="1" label="PackagePin2" idLabPos="-90.5986,-6.40876" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="Ck" IsBus="false" />
 
-<item itemtype="And Gate" CircId="And Gate-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-284,-172" rotation="0" hflip="1" vflip="1" label="And Gate-298" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+14 Ω" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10000 ps" Tr_ps="3000 ps" Tf_ps="4000 ps" invertPins="in0" />
 
-<item itemtype="BinCounter" CircId="BinCounter-296" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,-196" rotation="0" hflip="1" vflip="1" label="BinCounter-296" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Bits="4 _bits" Max_Value="15" Parallel_input="true" RCO="true" Bidir="false" Clock_Inverted="false" Reset_Inverted="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="BinCounter" CircId="BinCounter-296" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,-196" rotation="0" hflip="1" vflip="1" label="BinCounter-296" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_ldp," Bits="4 _bits" Max_Value="15" Parallel_input="true" RCO="true" Bidir="false" Clock_Inverted="false" Reset_Inverted="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Use_Enable="true" Load_Trigger="Clock" />
 
-<item itemtype="And Gate" CircId="And Gate-297" mainComp="false" Show_id="false" Show_Val="false" Pos="-284,-156" rotation="0" hflip="1" vflip="1" label="And Gate-297" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+14 Ω" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10000 ps" Tr_ps="3000 ps" Tf_ps="4000 ps" />
 
-<item itemtype="Node" CircId="Node-300" mainComp="false" Pos="-308,-160" />
 
 <item itemtype="Node" CircId="Node-314" mainComp="false" Pos="-352,-136" />
 
@@ -68,17 +65,12 @@
 
 <item itemtype="Connector" uid="Connector-474" startpinid="Fixed Volt.-79-pin" endpinid="BinCounter-296-in12" pointList="-240,-188,-236,-188" />
 
-<item itemtype="Connector" uid="Connector-477" startpinid="And Gate-297-out" endpinid="BinCounter-296-Pin_clk" pointList="-268,-156,-252,-156,-252,-164,-236,-164" />
 
-<item itemtype="Connector" uid="Connector-484" startpinid="And Gate-4-out" endpinid="BinCounter-296-Pin_ldp" pointList="-268,-172,-236,-172" />
 
-<item itemtype="Connector" uid="Connector-489" startpinid="Node-300-1" endpinid="And Gate-4-in1" pointList="-308,-160,-308,-168,-300,-168" />
 
-<item itemtype="Connector" uid="Connector-491" startpinid="Node-300-2" endpinid="And Gate-297-in0" pointList="-308,-160,-300,-160" />
 
 <item itemtype="Connector" uid="Connector-500" startpinid="BinCounter-296-Pin_rco" endpinid="And Gate-84-in0" pointList="-188,-164,-180,-164" />
 
-<item itemtype="Connector" uid="Connector-532" startpinid="And Gate-100-out" endpinid="And Gate-297-in1" pointList="-316,-140,-308,-140,-308,-152,-300,-152" />
 
 <item itemtype="Connector" uid="Connector-533" startpinid="Node-314-1" endpinid="And Gate-84-in1" pointList="-352,-136,-352,-124,-180,-124,-180,-156" />
 
@@ -86,10 +78,12 @@
 
 <item itemtype="Connector" uid="Connector-535" startpinid="Node-314-2" endpinid="And Gate-100-in1" pointList="-352,-136,-348,-136" />
 
-<item itemtype="Connector" uid="Connector-536" startpinid="Fixed Volt.-30-pin" endpinid="Node-300-0" pointList="-316,-160,-308,-160" />
 
 <item itemtype="Connector" uid="Connector-537" startpinid="Fixed Volt.-37-pin" endpinid="BinCounter-296-Pin_rst" pointList="-244,-140,-244,-156,-236,-156" />
 
-<item itemtype="Connector" uid="Connector-538" startpinid="Fixed Volt.-98-pin" endpinid="And Gate-4-in0" pointList="-316,-176,-300,-176" />
+
+<item itemtype="Connector" uid="Connector-CK" startpinid="Fixed Volt.-30-pin" endpinid="BinCounter-296-Pin_clk" pointList="-316,-160,-244,-160,-244,-156,-236,-156" />
+<item itemtype="Connector" uid="Connector-EN" startpinid="And Gate-100-out" endpinid="BinCounter-296-Pin_en" pointList="-316,-140,-252,-140,-252,-164,-236,-164" />
+<item itemtype="Connector" uid="Connector-LD" startpinid="Fixed Volt.-98-pin" endpinid="BinCounter-296-Pin_ldp" pointList="-316,-176,-260,-176,-260,-172,-236,-172" />
 
 </circuit>
