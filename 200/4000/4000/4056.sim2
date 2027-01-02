@@ -1,0 +1,156 @@
+<circuit version="2.0.0-" rev="260203" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Package" CircId="Package-LS" mainComp="false" Show_id="true" Show_Val="false" Pos="-136,-72" rotation="0" hflip="1" vflip="1" label="1- Logic Symbol" idLabPos="0,-20" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="None" Width="4" Height="9" Name="4056" Logic_Symbol="true" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=A; label=A&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=B; label=B&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=C; label=C&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=D; label=D&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=STB; label=STB&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=DFI; label=DFI&#xa;Pin; type=; xpos=40; ypos=8; angle=0; length=8; space=0; id=a; label=a&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=b; label=b&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=c; label=c&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=d; label=d&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=e; label=e&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=f; label=f&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=g; label=g&#xa;Pin; type=; xpos=-8; ypos=64; angle=180; length=8; space=0; id=VEE; label=VEE&#xa;" />
+<item itemtype="Package" CircId="Package-DIP" mainComp="false" Show_id="true" Show_Val="false" Pos="-136,-192" rotation="0" hflip="1" vflip="1" label="2- DIP" idLabPos="0,-20" labelrot="0" valLabPos="0,0" valLabRot="0" SubcType="None" Width="4" Height="9" Name="4056" Logic_Symbol="false" Custom_Color="false" BckGndColor="#ffffff" Border="false" Pins="Pin; type=; xpos=-8; ypos=8; angle=180; length=8; space=0; id=STB; label=STB&#xa;Pin; type=; xpos=-8; ypos=16; angle=180; length=8; space=0; id=C; label=C&#xa;Pin; type=; xpos=-8; ypos=24; angle=180; length=8; space=0; id=B; label=B&#xa;Pin; type=; xpos=-8; ypos=32; angle=180; length=8; space=0; id=D; label=D&#xa;Pin; type=; xpos=-8; ypos=40; angle=180; length=8; space=0; id=A; label=A&#xa;Pin; type=; xpos=-8; ypos=48; angle=180; length=8; space=0; id=DFI; label=DFI&#xa;Pin; type=; xpos=-8; ypos=56; angle=180; length=8; space=0; id=VEE; label=VEE&#xa;Pin; type=nc; xpos=-8; ypos=64; angle=180; length=8; space=0; id=Gnd; label=Gnd&#xa;Pin; type=nc; xpos=40; ypos=8; angle=0; length=8; space=0; id=Vcc; label=Vdd&#xa;Pin; type=; xpos=40; ypos=16; angle=0; length=8; space=0; id=f; label=f&#xa;Pin; type=; xpos=40; ypos=24; angle=0; length=8; space=0; id=g; label=g&#xa;Pin; type=; xpos=40; ypos=32; angle=0; length=8; space=0; id=e; label=e&#xa;Pin; type=; xpos=40; ypos=40; angle=0; length=8; space=0; id=d; label=d&#xa;Pin; type=; xpos=40; ypos=48; angle=0; length=8; space=0; id=c; label=c&#xa;Pin; type=; xpos=40; ypos=56; angle=0; length=8; space=0; id=b; label=b&#xa;Pin; type=; xpos=40; ypos=64; angle=0; length=8; space=0; id=a; label=a&#xa;" />
+
+<item itemtype="LatchD" CircId="LatchD-0" mainComp="false" Show_id="false" Show_Val="false" Pos="24,-56" rotation="0" hflip="1" vflip="1" label="LatchD-0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Channels="4 _Channels" Trigger="Enable" UseRS="false" Tristate="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+14 Ω" InPullups="0 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+16 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" Tpd_ps="10000 ps" Tr_ps="3000 ps" Tf_ps="4000 ps" />
+<item itemtype="Tunnel" CircId="Tunnel-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-72" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="A" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-72" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q0" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-64" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="B" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-64" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q1" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-56" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="C" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-56" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q2" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-48" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="D" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-8" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-48" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q3" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-40" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="STB" IsBus="false" />
+<item itemtype="Memory" CircId="Memory-0" mainComp="false" Show_id="false" Show_Val="false" Pos="184,-40" rotation="0" hflip="1" vflip="1" label="Memory-0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_Cs,Pin_outEnable," Address_Bits="5 _bits" Data_Bits="8 _bits" Persistent="true" Asynch="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+14 Ω" InPullups="0 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+16 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" Tpd_ps="10000 ps" Tr_ps="3000 ps" Tf_ps="4000 ps" Mem="63,6,91,79,102,109,125,7,127,111,56,118,115,119,64,0,64,121,36,48,25,18,2,120,0,16,71,9,12,8,63,127," />
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-72" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q0" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-64" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q1" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-56" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q2" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-14" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-48" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="q3" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-15" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-40" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="DFI" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-16" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-16" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="gnd" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-17" mainComp="false" Show_id="false" Show_Val="false" Pos="136,-8" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="gnd" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-18" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-8" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="gnd" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-19" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-72" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sa" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-20" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-64" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sb" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-21" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-56" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sc" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-48" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sd" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-23" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-40" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="se" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-24" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-32" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sf" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="232,-24" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sg" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-26" mainComp="false" Show_id="false" Show_Val="false" Pos="136,40" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="gnd" IsBus="false" />
+<item itemtype="Ground" CircId="Ground-27" mainComp="false" Show_id="false" Show_Val="false" Pos="160,64" rotation="0" hflip="1" vflip="1" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-0" mainComp="false" Show_id="false" Show_Val="false" Pos="344,-184" rotation="0" hflip="1" vflip="1" label="MuxAnalog-0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-29" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-176" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="a" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-30" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-160" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sa" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-1" mainComp="false" Show_id="false" Show_Val="false" Pos="344,-128" rotation="0" hflip="1" vflip="1" label="MuxAnalog-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-32" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-120" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="b" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-33" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-104" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sb" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-2" mainComp="false" Show_id="false" Show_Val="false" Pos="344,-72" rotation="0" hflip="1" vflip="1" label="MuxAnalog-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-35" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-64" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="c" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-36" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-48" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sc" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-3" mainComp="false" Show_id="false" Show_Val="false" Pos="344,-16" rotation="0" hflip="1" vflip="1" label="MuxAnalog-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-38" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-8" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="d" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-39" mainComp="false" Show_id="false" Show_Val="false" Pos="296,8" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sd" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-4" mainComp="false" Show_id="false" Show_Val="false" Pos="344,40" rotation="0" hflip="1" vflip="1" label="MuxAnalog-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-41" mainComp="false" Show_id="false" Show_Val="false" Pos="296,48" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="e" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-42" mainComp="false" Show_id="false" Show_Val="false" Pos="296,64" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="se" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-5" mainComp="false" Show_id="false" Show_Val="false" Pos="344,96" rotation="0" hflip="1" vflip="1" label="MuxAnalog-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-44" mainComp="false" Show_id="false" Show_Val="false" Pos="296,104" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="f" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-45" mainComp="false" Show_id="false" Show_Val="false" Pos="296,120" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sf" IsBus="false" />
+<item itemtype="MuxAnalog" CircId="MuxAnalog-6" mainComp="false" Show_id="false" Show_Val="false" Pos="344,152" rotation="0" hflip="1" vflip="1" label="MuxAnalog-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Address_Bits="1 _bits" Impedance="1 Ω" />
+<item itemtype="Tunnel" CircId="Tunnel-47" mainComp="false" Show_id="false" Show_Val="false" Pos="296,160" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="g" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-48" mainComp="false" Show_id="false" Show_Val="false" Pos="296,176" rotation="0" hflip="1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="sg" IsBus="false" />
+<item itemtype="Ground" CircId="Ground-49" mainComp="false" Show_id="false" Show_Val="false" Pos="312,224" rotation="0" hflip="1" vflip="1" />
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="312,-88" />
+<item itemtype="Node" CircId="Node-51" mainComp="false" Pos="312,-32" />
+<item itemtype="Node" CircId="Node-52" mainComp="false" Pos="312,24" />
+<item itemtype="Node" CircId="Node-53" mainComp="false" Pos="312,80" />
+<item itemtype="Node" CircId="Node-54" mainComp="false" Pos="312,136" />
+<item itemtype="Node" CircId="Node-55" mainComp="false" Pos="312,192" />
+<item itemtype="Rail" CircId="Rail-56" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="352,216" rotation="0" hflip="1" vflip="1" label="Rail-56" idLabPos="-16,-24" labelrot="0" valLabPos="-7,-4" valLabRot="0" Voltage="5 V" />
+<item itemtype="Node" CircId="Node-57" mainComp="false" Pos="384,-112" />
+<item itemtype="Node" CircId="Node-58" mainComp="false" Pos="384,-56" />
+<item itemtype="Node" CircId="Node-59" mainComp="false" Pos="384,0" />
+<item itemtype="Node" CircId="Node-60" mainComp="false" Pos="384,56" />
+<item itemtype="Node" CircId="Node-61" mainComp="false" Pos="384,112" />
+<item itemtype="Node" CircId="Node-62" mainComp="false" Pos="384,168" />
+<item itemtype="Tunnel" CircId="Tunnel-63" mainComp="false" Show_id="false" Show_Val="false" Pos="424,216" rotation="0" hflip="-1" vflip="1" idLabPos="-16,-24" labelrot="0" valLabPos="16,0" valLabRot="45" Name="VEE" IsBus="false" />
+<item itemtype="Node" CircId="Node-64" mainComp="false" Pos="400,-120" />
+<item itemtype="Node" CircId="Node-65" mainComp="false" Pos="400,-64" />
+<item itemtype="Node" CircId="Node-66" mainComp="false" Pos="400,-8" />
+<item itemtype="Node" CircId="Node-67" mainComp="false" Pos="400,48" />
+<item itemtype="Node" CircId="Node-68" mainComp="false" Pos="400,104" />
+<item itemtype="Node" CircId="Node-69" mainComp="false" Pos="400,160" />
+
+<item itemtype="Connector" uid="Connector-0" startpinid="Tunnel-1-pin" endpinid="LatchD-0-in0" pointList="-24,-72,0,-72" />
+<item itemtype="Connector" uid="Connector-1" startpinid="LatchD-0-out0" endpinid="Tunnel-2-pin" pointList="48,-72,72,-72" />
+<item itemtype="Connector" uid="Connector-2" startpinid="Tunnel-3-pin" endpinid="LatchD-0-in1" pointList="-24,-64,0,-64" />
+<item itemtype="Connector" uid="Connector-3" startpinid="LatchD-0-out1" endpinid="Tunnel-4-pin" pointList="48,-64,72,-64" />
+<item itemtype="Connector" uid="Connector-4" startpinid="Tunnel-5-pin" endpinid="LatchD-0-in2" pointList="-24,-56,0,-56" />
+<item itemtype="Connector" uid="Connector-5" startpinid="LatchD-0-out2" endpinid="Tunnel-6-pin" pointList="48,-56,72,-56" />
+<item itemtype="Connector" uid="Connector-6" startpinid="Tunnel-7-pin" endpinid="LatchD-0-in3" pointList="-24,-48,0,-48" />
+<item itemtype="Connector" uid="Connector-7" startpinid="LatchD-0-out3" endpinid="Tunnel-8-pin" pointList="48,-48,72,-48" />
+<item itemtype="Connector" uid="Connector-8" startpinid="Tunnel-9-pin" endpinid="LatchD-0-Pin_clock" pointList="-24,-40,0,-40" />
+<item itemtype="Connector" uid="Connector-9" startpinid="Tunnel-11-pin" endpinid="Memory-0-in0" pointList="136,-72,160,-72" />
+<item itemtype="Connector" uid="Connector-10" startpinid="Tunnel-12-pin" endpinid="Memory-0-in1" pointList="136,-64,160,-64" />
+<item itemtype="Connector" uid="Connector-11" startpinid="Tunnel-13-pin" endpinid="Memory-0-in2" pointList="136,-56,160,-56" />
+<item itemtype="Connector" uid="Connector-12" startpinid="Tunnel-14-pin" endpinid="Memory-0-in3" pointList="136,-48,160,-48" />
+<item itemtype="Connector" uid="Connector-13" startpinid="Tunnel-15-pin" endpinid="Memory-0-in4" pointList="136,-40,160,-40" />
+<item itemtype="Connector" uid="Connector-14" startpinid="Tunnel-16-pin" endpinid="Memory-0-Pin_We" pointList="136,-16,160,-16" />
+<item itemtype="Connector" uid="Connector-15" startpinid="Tunnel-17-pin" endpinid="Memory-0-Pin_outEnable" pointList="136,-8,160,-8" />
+<item itemtype="Connector" uid="Connector-16" startpinid="Memory-0-Pin_Cs" endpinid="Tunnel-18-pin" pointList="208,-8,232,-8" />
+<item itemtype="Connector" uid="Connector-17" startpinid="Memory-0-out0" endpinid="Tunnel-19-pin" pointList="208,-72,232,-72" />
+<item itemtype="Connector" uid="Connector-18" startpinid="Memory-0-out1" endpinid="Tunnel-20-pin" pointList="208,-64,232,-64" />
+<item itemtype="Connector" uid="Connector-19" startpinid="Memory-0-out2" endpinid="Tunnel-21-pin" pointList="208,-56,232,-56" />
+<item itemtype="Connector" uid="Connector-20" startpinid="Memory-0-out3" endpinid="Tunnel-22-pin" pointList="208,-48,232,-48" />
+<item itemtype="Connector" uid="Connector-21" startpinid="Memory-0-out4" endpinid="Tunnel-23-pin" pointList="208,-40,232,-40" />
+<item itemtype="Connector" uid="Connector-22" startpinid="Memory-0-out5" endpinid="Tunnel-24-pin" pointList="208,-32,232,-32" />
+<item itemtype="Connector" uid="Connector-23" startpinid="Memory-0-out6" endpinid="Tunnel-25-pin" pointList="208,-24,232,-24" />
+<item itemtype="Connector" uid="Connector-24" startpinid="Tunnel-26-pin" endpinid="Ground-27-Gnd" pointList="136,40,160,40,160,48" />
+<item itemtype="Connector" uid="Connector-25" startpinid="Tunnel-29-pin" endpinid="MuxAnalog-0-PinInput" pointList="296,-176,320,-176" />
+<item itemtype="Connector" uid="Connector-26" startpinid="Tunnel-30-pin" endpinid="MuxAnalog-0-pinAddr0" pointList="296,-160,320,-160" />
+<item itemtype="Connector" uid="Connector-27" startpinid="Tunnel-32-pin" endpinid="MuxAnalog-1-PinInput" pointList="296,-120,320,-120" />
+<item itemtype="Connector" uid="Connector-28" startpinid="Tunnel-33-pin" endpinid="MuxAnalog-1-pinAddr0" pointList="296,-104,320,-104" />
+<item itemtype="Connector" uid="Connector-29" startpinid="Tunnel-35-pin" endpinid="MuxAnalog-2-PinInput" pointList="296,-64,320,-64" />
+<item itemtype="Connector" uid="Connector-30" startpinid="Tunnel-36-pin" endpinid="MuxAnalog-2-pinAddr0" pointList="296,-48,320,-48" />
+<item itemtype="Connector" uid="Connector-31" startpinid="Tunnel-38-pin" endpinid="MuxAnalog-3-PinInput" pointList="296,-8,320,-8" />
+<item itemtype="Connector" uid="Connector-32" startpinid="Tunnel-39-pin" endpinid="MuxAnalog-3-pinAddr0" pointList="296,8,320,8" />
+<item itemtype="Connector" uid="Connector-33" startpinid="Tunnel-41-pin" endpinid="MuxAnalog-4-PinInput" pointList="296,48,320,48" />
+<item itemtype="Connector" uid="Connector-34" startpinid="Tunnel-42-pin" endpinid="MuxAnalog-4-pinAddr0" pointList="296,64,320,64" />
+<item itemtype="Connector" uid="Connector-35" startpinid="Tunnel-44-pin" endpinid="MuxAnalog-5-PinInput" pointList="296,104,320,104" />
+<item itemtype="Connector" uid="Connector-36" startpinid="Tunnel-45-pin" endpinid="MuxAnalog-5-pinAddr0" pointList="296,120,320,120" />
+<item itemtype="Connector" uid="Connector-37" startpinid="Tunnel-47-pin" endpinid="MuxAnalog-6-PinInput" pointList="296,160,320,160" />
+<item itemtype="Connector" uid="Connector-38" startpinid="Tunnel-48-pin" endpinid="MuxAnalog-6-pinAddr0" pointList="296,176,320,176" />
+<item itemtype="Connector" uid="Connector-39" startpinid="MuxAnalog-0-PinEnable" endpinid="Node-50-0" pointList="320,-144,312,-144,312,-88" />
+<item itemtype="Connector" uid="Connector-40" startpinid="MuxAnalog-1-PinEnable" endpinid="Node-50-1" pointList="320,-88,312,-88" />
+<item itemtype="Connector" uid="Connector-41" startpinid="Node-50-2" endpinid="Node-51-0" pointList="312,-88,312,-32" />
+<item itemtype="Connector" uid="Connector-42" startpinid="MuxAnalog-2-PinEnable" endpinid="Node-51-1" pointList="320,-32,312,-32" />
+<item itemtype="Connector" uid="Connector-43" startpinid="Node-51-2" endpinid="Node-52-0" pointList="312,-32,312,24" />
+<item itemtype="Connector" uid="Connector-44" startpinid="MuxAnalog-3-PinEnable" endpinid="Node-52-1" pointList="320,24,312,24" />
+<item itemtype="Connector" uid="Connector-45" startpinid="Node-52-2" endpinid="Node-53-0" pointList="312,24,312,80" />
+<item itemtype="Connector" uid="Connector-46" startpinid="MuxAnalog-4-PinEnable" endpinid="Node-53-1" pointList="320,80,312,80" />
+<item itemtype="Connector" uid="Connector-47" startpinid="Node-53-2" endpinid="Node-54-0" pointList="312,80,312,136" />
+<item itemtype="Connector" uid="Connector-48" startpinid="MuxAnalog-5-PinEnable" endpinid="Node-54-1" pointList="320,136,312,136" />
+<item itemtype="Connector" uid="Connector-49" startpinid="Node-54-2" endpinid="Node-55-0" pointList="312,136,312,192" />
+<item itemtype="Connector" uid="Connector-50" startpinid="MuxAnalog-6-PinEnable" endpinid="Node-55-1" pointList="320,192,312,192" />
+<item itemtype="Connector" uid="Connector-51" startpinid="Node-55-2" endpinid="Ground-49-Gnd" pointList="312,192,312,208" />
+<item itemtype="Connector" uid="Connector-52" startpinid="MuxAnalog-0-pinY1" endpinid="Node-57-0" pointList="368,-168,384,-168,384,-112" />
+<item itemtype="Connector" uid="Connector-53" startpinid="MuxAnalog-1-pinY1" endpinid="Node-57-1" pointList="368,-112,384,-112" />
+<item itemtype="Connector" uid="Connector-54" startpinid="Node-57-2" endpinid="Node-58-0" pointList="384,-112,384,-56" />
+<item itemtype="Connector" uid="Connector-55" startpinid="MuxAnalog-2-pinY1" endpinid="Node-58-1" pointList="368,-56,384,-56" />
+<item itemtype="Connector" uid="Connector-56" startpinid="Node-58-2" endpinid="Node-59-0" pointList="384,-56,384,0" />
+<item itemtype="Connector" uid="Connector-57" startpinid="MuxAnalog-3-pinY1" endpinid="Node-59-1" pointList="368,0,384,0" />
+<item itemtype="Connector" uid="Connector-58" startpinid="Node-59-2" endpinid="Node-60-0" pointList="384,0,384,56" />
+<item itemtype="Connector" uid="Connector-59" startpinid="MuxAnalog-4-pinY1" endpinid="Node-60-1" pointList="368,56,384,56" />
+<item itemtype="Connector" uid="Connector-60" startpinid="Node-60-2" endpinid="Node-61-0" pointList="384,56,384,112" />
+<item itemtype="Connector" uid="Connector-61" startpinid="MuxAnalog-5-pinY1" endpinid="Node-61-1" pointList="368,112,384,112" />
+<item itemtype="Connector" uid="Connector-62" startpinid="Node-61-2" endpinid="Node-62-0" pointList="384,112,384,168" />
+<item itemtype="Connector" uid="Connector-63" startpinid="MuxAnalog-6-pinY1" endpinid="Node-62-1" pointList="368,168,384,168" />
+<item itemtype="Connector" uid="Connector-64" startpinid="Node-62-2" endpinid="Rail-56-outnod" pointList="384,168,384,216,368,216" />
+<item itemtype="Connector" uid="Connector-65" startpinid="MuxAnalog-0-pinY0" endpinid="Node-64-0" pointList="368,-176,400,-176,400,-120" />
+<item itemtype="Connector" uid="Connector-66" startpinid="MuxAnalog-1-pinY0" endpinid="Node-64-1" pointList="368,-120,400,-120" />
+<item itemtype="Connector" uid="Connector-67" startpinid="Node-64-2" endpinid="Node-65-0" pointList="400,-120,400,-64" />
+<item itemtype="Connector" uid="Connector-68" startpinid="MuxAnalog-2-pinY0" endpinid="Node-65-1" pointList="368,-64,400,-64" />
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-65-2" endpinid="Node-66-0" pointList="400,-64,400,-8" />
+<item itemtype="Connector" uid="Connector-70" startpinid="MuxAnalog-3-pinY0" endpinid="Node-66-1" pointList="368,-8,400,-8" />
+<item itemtype="Connector" uid="Connector-71" startpinid="Node-66-2" endpinid="Node-67-0" pointList="400,-8,400,48" />
+<item itemtype="Connector" uid="Connector-72" startpinid="MuxAnalog-4-pinY0" endpinid="Node-67-1" pointList="368,48,400,48" />
+<item itemtype="Connector" uid="Connector-73" startpinid="Node-67-2" endpinid="Node-68-0" pointList="400,48,400,104" />
+<item itemtype="Connector" uid="Connector-74" startpinid="MuxAnalog-5-pinY0" endpinid="Node-68-1" pointList="368,104,400,104" />
+<item itemtype="Connector" uid="Connector-75" startpinid="Node-68-2" endpinid="Node-69-0" pointList="400,104,400,160" />
+<item itemtype="Connector" uid="Connector-76" startpinid="MuxAnalog-6-pinY0" endpinid="Node-69-1" pointList="368,160,400,160" />
+<item itemtype="Connector" uid="Connector-77" startpinid="Node-69-2" endpinid="Tunnel-63-pin" pointList="400,160,400,216,424,216" />
+
+</circuit>

@@ -5,16 +5,35 @@
 
   <itemset category="4000 Series/4000-4099" type="Subcircuit" folder="4000">
     <item name="4001"  info="quad 2-input NOR gate" ></item>
+    <item name="4006"  info="18-stage static shift register" ></item>
+    <item name="4009"  info="hex inverting buffer/level converter" ></item>
+    <item name="4010"  info="hex buffer/level converter" ></item>
     <item name="4011"  info="quad 2-input NAND gate" ></item>
     <item name="4012"  info="dual 4-input NAND gate" ></item>
     <item name="4013"  info="dual D flip-flop, set and reset" ></item>
+    <item name="4014"  info="8-stage static shift register, synchronous parallel load" ></item>
+    <item name="4015"  info="dual 4-stage static shift register" ></item>
     <item name="4017"  info="decade counter with 10 decoded outputs" ></item>
+    <item name="4018"  info="presettable divide-by-N counter" ></item>
+    <item name="4019"  info="quad AND-OR select gate (2-input multiplexer)" ></item>
+    <item name="4021"  info="8-stage static shift register, asynchronous parallel load" ></item>
     <item name="4023"  info="triple 3-input NAND gate" ></item>
     <item name="4025"  info="triple 3-input NOR gate" ></item>
+    <item name="4026"  info="decade counter/divider, 7-segment outputs, display enable" ></item>
+    <item name="4027"  info="dual J-K flip-flop, set and reset" ></item>
+    <item name="4029"  info="presettable up/down counter, binary or decade" ></item>
+    <item name="4033"  info="decade counter/divider, 7-segment outputs, ripple blanking" ></item>
+    <item name="4035"  info="4-stage parallel in/parallel out shift register, J-K serial inputs" ></item>
     <item name="4040"  info="12-stage ripple-carry binary counter" ></item>
+    <item name="4042"  info="quad clocked D latch, clock polarity" ></item>
+    <item name="4043"  info="quad 3-state NOR R/S latch" ></item>
+    <item name="4044"  info="quad 3-state NAND R/S latch" ></item>
     <item name="4051"  info="8-channel analog multiplexer/demultiplexer" ></item>
     <item name="4052"  info="dual 4-channel analog multiplexer/demultiplexer" ></item>
     <item name="4053"  info="triple 2-channel analog multiplexer/demultiplexer" ></item>
+    <item name="4054"  info="4-segment LCD driver with strobed latches" ></item>
+    <item name="4055"  info="BCD to 7-segment LCD decoder/driver" ></item>
+    <item name="4056"  info="BCD to 7-segment LCD decoder/driver with strobed latch" ></item>
     <item name="4060"  info="14-stage ripple-carry binary counter and oscillator" ></item>
     <item name="4066"  info="quad bilateral switch" ></item>
     <item name="4068"  info="8-input NAND/AND gate" ></item>
@@ -24,16 +43,49 @@
     <item name="4072"  info="dual 4-input OR gate" ></item>
     <item name="4073"  info="triple 3-input AND gate" ></item>
     <item name="4075"  info="triple 3-input OR gate" ></item>
+    <item name="4076"  info="4-bit D register, 3-state outputs" ></item>
     <item name="4077"  info="quad 2-input XNOR gate" ></item>
     <item name="4078"  info="8-input NOR/OR gate" ></item>
     <item name="4081"  info="quad 2-input AND gate" ></item>
     <item name="4082"  info="dual 4-input AND gate" ></item>
+    <item name="4085"  info="dual 2-wide 2-input AND-OR-INVERT gate" ></item>
     <item name="4093"  info="quad 2-input NAND Schmitt trigger" ></item>
+    <item name="4094"  info="8-stage shift and store register, 3-state outputs" ></item>
+    <item name="4095"  info="gated J-K flip-flop, non-inverting J and K inputs" ></item>
+    <item name="4096"  info="gated J-K flip-flop, inverting and non-inverting J and K inputs" ></item>
+    <item name="4098"  info="dual monostable multivibrator" ></item>
+    <item name="4099"  info="8-bit addressable latch" ></item>
+    <item name="4495"  info="hexadecimal to 7-segment latch/decoder/driver" ></item>
   </itemset>
 
   <itemset category="4000 Series/4500-4599" type="Subcircuit" folder="4000">
+    <item name="4502"  info="strobed hex inverter/buffer, 3-state outputs" ></item>
+    <item name="4503"  info="hex buffer, 3-state outputs" ></item>
+    <item name="4508"  info="dual 4-bit latch, reset, 3-state outputs" ></item>
+    <item name="4510"  info="presettable BCD up/down counter" ></item>
+    <item name="4511"  info="BCD to 7-segment latch/decoder/driver" ></item>
+    <item name="4512"  info="8-channel data selector, 3-state output" ></item>
+    <item name="4516"  info="presettable binary up/down counter" ></item>
+    <item name="4522"  info="programmable BCD divide-by-N down counter" ></item>
+    <item name="4526"  info="programmable binary divide-by-N down counter" ></item>
+    <item name="4532"  info="8-bit priority encoder" ></item>
+    <item name="4539"  info="dual 4-channel data selector" ></item>
+    <item name="4553"  info="3-digit BCD counter, multiplexed outputs" ></item>
+    <item name="4555"  info="dual binary to 1-of-4 decoder/demultiplexer" ></item>
+    <item name="4556"  info="dual binary to 1-of-4 decoder/demultiplexer, inverted outputs" ></item>
+    <item name="4560"  info="NBCD adder" ></item>
+    <item name="4561"  info="9s complementer" ></item>
   </itemset>
 
   <itemset category="4000 Series/40100-up" type="Subcircuit" folder="4000">
+    <item name="40110" info="decade up/down counter/latch/7-segment driver" ></item>
+    <item name="40160" info="synchronous presettable decade counter, asynchronous clear" ></item>
+    <item name="40161" info="synchronous presettable binary counter, asynchronous clear" ></item>
+    <item name="40162" info="synchronous presettable decade counter, synchronous clear" ></item>
+    <item name="40163" info="synchronous presettable binary counter, synchronous clear" ></item>
+    <item name="40174" info="hex D flip-flop, reset" ></item>
+    <item name="40175" info="quad D flip-flop, reset, true and complement outputs" ></item>
+    <item name="40192" info="presettable up/down decade counter, dual clock" ></item>
+    <item name="40193" info="presettable up/down binary counter, dual clock" ></item>
   </itemset>
 </itemlib>
