@@ -6,9 +6,9 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-193" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,84" rotation="0" hflip="1" vflip="1" label="Tunnel-193" idLabPos="-56,-22" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="CLK" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-194" mainComp="false" Show_id="false" Show_Val="false" Pos="140,68" rotation="0" hflip="-1" vflip="1" label="Tunnel-194" idLabPos="16,-16" labelrot="0" valLabPos="16,0" valLabRot="45" Name="!Co" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-194" mainComp="false" Show_id="false" Show_Val="false" Pos="236,72" rotation="0" hflip="-1" vflip="1" label="Tunnel-194" idLabPos="16,-16" labelrot="0" valLabPos="16,0" valLabRot="45" Name="!Co" IsBus="false" />
 
-<item itemtype="Tunnel" CircId="Tunnel-195" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,92" rotation="0" hflip="1" vflip="1" label="Tunnel-195" idLabPos="-46,-26" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!Ci" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-195" mainComp="false" Show_id="false" Show_Val="false" Pos="76,68" rotation="0" hflip="1" vflip="1" label="Tunnel-195" idLabPos="-46,-26" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!Ci" IsBus="false" />
 
 <item itemtype="Tunnel" CircId="Tunnel-196" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,-44" rotation="0" hflip="1" vflip="1" label="Tunnel-196" idLabPos="-44,-28" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="J0" IsBus="false" />
 
@@ -30,13 +30,12 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-205" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,-36" rotation="0" hflip="1" vflip="1" label="Tunnel-205" idLabPos="-44,-28" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="J1" IsBus="false" />
 
-<item itemtype="BinCounter" CircId="BinCounter-207" mainComp="false" Show_id="false" Show_Val="false" Pos="108,12" rotation="0" hflip="1" vflip="1" label="BinCounter-207" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_rbo," Bits="8 _bits" Max_Value="255" Parallel_input="true" RCO="true" Bidir="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+16 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="BinCounter" CircId="BinCounter-207" mainComp="false" Show_id="false" Show_Val="false" Pos="108,12" rotation="0" hflip="1" vflip="1" label="BinCounter-207" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_en," Bits="8 _bits" Max_Value="255" Parallel_input="true" RCO="true" Bidir="true" Use_Enable="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+16 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
 
 <item itemtype="Tunnel" CircId="Tunnel-208" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,12" rotation="0" hflip="1" vflip="1" label="Tunnel-208" idLabPos="-45,-29" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="J7" IsBus="false" />
 
-<item itemtype="And Gate" CircId="And Gate-210" mainComp="false" Show_id="false" Show_Val="false" Pos="36,88" rotation="0" hflip="1" vflip="1" label="And Gate-210" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
 
-<item itemtype="Or Gate" CircId="Or Gate-211" mainComp="false" Show_id="false" Show_Val="false" Pos="36,52" rotation="0" hflip="1" vflip="1" label="Or Gate-211" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in0,in1," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="3 _Inputs" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="Or Gate" CircId="Or Gate-211" mainComp="false" Show_id="false" Show_Val="false" Pos="36,52" rotation="0" hflip="1" vflip="1" label="Or Gate-211" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in0,in1," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="3 _Inputs" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="3" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
 
 <item itemtype="And Gate" CircId="And Gate-212" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,68" rotation="0" hflip="1" vflip="1" label="And Gate-212" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in0," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="3" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
 
@@ -50,7 +49,6 @@
 
 <item itemtype="Node" CircId="Node-215" mainComp="false" Pos="-52,76" />
 
-<item itemtype="Node" CircId="Node-232" mainComp="false" Pos="-4,44" />
 
 <item itemtype="Node" CircId="Node-241" mainComp="false" Pos="48,12" />
 
@@ -70,15 +68,20 @@
 
 <item itemtype="Node" CircId="Node-233" mainComp="false" Pos="-4,20" />
 
-<item itemtype="Connector" uid="Connector-472" startpinid="Tunnel-195-pin" endpinid="And Gate-210-in1" pointList="-60,92,20,92" />
+<item itemtype="Tunnel" CircId="Tunnel-901" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,120" rotation="0" hflip="1" vflip="1" label="Tunnel-203" idLabPos="-39,-25" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!CLR" IsBus="false" />
+<item itemtype="Node" CircId="Node-902" mainComp="false" Pos="-44,120" />
+<item itemtype="Buffer" CircId="Buffer-903" mainComp="false" Show_id="false" Show_Val="false" Pos="-12,136" rotation="0" hflip="1" vflip="1" label="Buffer-214" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_outEnable," Small="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" Tristate="false" pd_n="5" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="And Gate" CircId="And Gate-904" mainComp="false" Show_id="false" Show_Val="false" Pos="36,124" rotation="0" hflip="1" vflip="1" label="And Gate-210" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="Tunnel" CircId="Tunnel-905" mainComp="false" Show_id="false" Show_Val="false" Pos="68,124" rotation="0" hflip="-1" vflip="1" label="Tunnel-203" idLabPos="-39,-25" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="sel" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-906" mainComp="false" Show_id="false" Show_Val="false" Pos="12,20" rotation="0" hflip="-1" vflip="1" label="Tunnel-203" idLabPos="-39,-25" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="sel" IsBus="false" />
 
-<item itemtype="Connector" uid="Connector-475" startpinid="BinCounter-207-Pin_rbo" endpinid="Tunnel-194-pin" pointList="132,68,140,68" />
 
+<item itemtype="And Gate" CircId="And Gate-921" mainComp="false" Show_id="false" Show_Val="false" Pos="204,72" rotation="0" hflip="1" vflip="1" label="And Gate-210" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1,out," Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="2" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+<item itemtype="Tunnel" CircId="Tunnel-922" mainComp="false" Show_id="false" Show_Val="false" Pos="180,76" rotation="0" hflip="1" vflip="1" label="Tunnel-195" idLabPos="-46,-26" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!Ci" IsBus="false" />
 <item itemtype="Connector" uid="Connector-476" startpinid="BinCounter-207-Pin_ldp" endpinid="Or Gate-211-out" pointList="84,52,52,52" />
 
 <item itemtype="Connector" uid="Connector-480" startpinid="Tunnel-197-pin" endpinid="And Gate-212-in0" pointList="-60,60,-20,60" />
 
-<item itemtype="Connector" uid="Connector-482" startpinid="And Gate-210-in0" endpinid="Node-213-0" pointList="20,84,-52,84" />
 
 <item itemtype="Connector" uid="Connector-483" startpinid="Node-213-2" endpinid="Tunnel-193-pin" pointList="-52,84,-60,84" />
 
@@ -90,7 +93,6 @@
 
 <item itemtype="Connector" uid="Connector-487" startpinid="Node-215-2" endpinid="And Gate-212-in1" pointList="-52,76,-52,68,-20,68" />
 
-<item itemtype="Connector" uid="Connector-473" startpinid="And Gate-210-out" endpinid="BinCounter-207-Pin_clk" pointList="52,88,76,88,76,68,84,68" />
 
 <item itemtype="Connector" uid="Connector-502" startpinid="And Gate-212-out" endpinid="Or Gate-211-in2" pointList="12,68,16,68,16,60,20,60" />
 
@@ -112,9 +114,7 @@
 
 <item itemtype="Connector" uid="Connector-526" startpinid="Tunnel-204-pin" endpinid="LatchD-231-in4" pointList="-68,-12,-60,-12" />
 
-<item itemtype="Connector" uid="Connector-528" startpinid="Tunnel-203-pin" endpinid="Node-232-0" pointList="-60,44,-4,44" />
 
-<item itemtype="Connector" uid="Connector-529" startpinid="Node-232-2" endpinid="Or Gate-211-in0" pointList="-4,44,20,44" />
 
 <item itemtype="Connector" uid="Connector-564" startpinid="Node-241-2" endpinid="BinCounter-207-in17" pointList="48,12,48,44,84,44" />
 
@@ -166,8 +166,19 @@
 
 <item itemtype="Connector" uid="Connector-532" startpinid="Node-233-2" endpinid="LatchD-229-Pin_outEnable" pointList="-4,20,-4,-60,-12,-60" />
 
-<item itemtype="Connector" uid="Connector-531" startpinid="Node-232-1" endpinid="Node-233-0" pointList="-4,44,-4,20" />
 
 <item itemtype="Connector" uid="Connector-530" startpinid="Node-233-1" endpinid="LatchD-231-Pin_outEnable" pointList="-4,20,-12,20" />
 
+<item itemtype="Connector" uid="Connector-901" startpinid="Tunnel-901-pin" endpinid="Node-902-0" pointList="-60,120,-44,120" />
+<item itemtype="Connector" uid="Connector-902" startpinid="Node-902-1" endpinid="And Gate-904-in0" pointList="-44,120,20,120" />
+<item itemtype="Connector" uid="Connector-903" startpinid="Node-902-2" endpinid="Buffer-903-in0" pointList="-44,120,-44,136,-28,136" />
+<item itemtype="Connector" uid="Connector-904" startpinid="Buffer-903-out" endpinid="And Gate-904-in1" pointList="4,136,12,136,12,128,20,128" />
+<item itemtype="Connector" uid="Connector-905" startpinid="And Gate-904-out" endpinid="Tunnel-905-pin" pointList="52,124,68,124" />
+<item itemtype="Connector" uid="Connector-906" startpinid="Node-233-0" endpinid="Tunnel-906-pin" pointList="-4,20,12,20" />
+<item itemtype="Connector" uid="Connector-907" startpinid="Tunnel-203-pin" endpinid="Or Gate-211-in0" pointList="-60,44,20,44" />
+<item itemtype="Connector" uid="Connector-921" startpinid="Node-213-0" endpinid="BinCounter-207-Pin_clk" pointList="-52,84,80,84,80,76,84,76" />
+<item itemtype="Connector" uid="Connector-922" startpinid="Tunnel-195-pin" endpinid="BinCounter-207-Pin_en" pointList="76,68,84,68" />
+<item itemtype="Connector" uid="Connector-923" startpinid="BinCounter-207-Pin_rbo" endpinid="And Gate-921-in0" pointList="132,68,188,68" />
+<item itemtype="Connector" uid="Connector-924" startpinid="Tunnel-922-pin" endpinid="And Gate-921-in1" pointList="180,76,188,76" />
+<item itemtype="Connector" uid="Connector-925" startpinid="And Gate-921-out" endpinid="Tunnel-194-pin" pointList="220,72,236,72" />
 </circuit>
