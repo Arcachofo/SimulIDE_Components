@@ -1,0 +1,39 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+  <itemset category="Logic/4000 Series" icon="ic2.png"/>
+
+  <itemset category="4000 Series/4000-4099" type="Subcircuit" folder="4000">
+    <item name="4001"  info="quad 2-input NOR gate" ></item>
+    <item name="4011"  info="quad 2-input NAND gate" ></item>
+    <item name="4012"  info="dual 4-input NAND gate" ></item>
+    <item name="4013"  info="dual D flip-flop, set and reset" ></item>
+    <item name="4017"  info="decade counter with 10 decoded outputs" ></item>
+    <item name="4023"  info="triple 3-input NAND gate" ></item>
+    <item name="4025"  info="triple 3-input NOR gate" ></item>
+    <item name="4040"  info="12-stage ripple-carry binary counter" ></item>
+    <item name="4051"  info="8-channel analog multiplexer/demultiplexer" ></item>
+    <item name="4052"  info="dual 4-channel analog multiplexer/demultiplexer" ></item>
+    <item name="4053"  info="triple 2-channel analog multiplexer/demultiplexer" ></item>
+    <item name="4060"  info="14-stage ripple-carry binary counter and oscillator" ></item>
+    <item name="4066"  info="quad bilateral switch" ></item>
+    <item name="4068"  info="8-input NAND/AND gate" ></item>
+    <item name="4069"  info="hex inverter" ></item>
+    <item name="4070"  info="quad 2-input XOR gate" ></item>
+    <item name="4071"  info="quad 2-input OR gate" ></item>
+    <item name="4072"  info="dual 4-input OR gate" ></item>
+    <item name="4073"  info="triple 3-input AND gate" ></item>
+    <item name="4075"  info="triple 3-input OR gate" ></item>
+    <item name="4077"  info="quad 2-input XNOR gate" ></item>
+    <item name="4078"  info="8-input NOR/OR gate" ></item>
+    <item name="4081"  info="quad 2-input AND gate" ></item>
+    <item name="4082"  info="dual 4-input AND gate" ></item>
+    <item name="4093"  info="quad 2-input NAND Schmitt trigger" ></item>
+  </itemset>
+
+  <itemset category="4000 Series/4500-4599" type="Subcircuit" folder="4000">
+  </itemset>
+
+  <itemset category="4000 Series/40100-up" type="Subcircuit" folder="4000">
+  </itemset>
+</itemlib>
