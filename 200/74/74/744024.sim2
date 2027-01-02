@@ -17,6 +17,8 @@
 <item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-1004,-284" rotation="0" hflip="1" vflip="1" idLabPos="-84,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!CK" IsBus="false" />
 
 <item itemtype="Tunnel" CircId="Tunnel-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-1004,-276" rotation="0" hflip="1" vflip="1" idLabPos="-86,-7" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="RST" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-MR" mainComp="false" Show_id="false" Show_Val="false" Pos="-1004,-268" rotation="0" hflip="1" vflip="1" idLabPos="-86,-7" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="MR" IsBus="false" />
+<item itemtype="Node" CircId="Node-MR" mainComp="false" Pos="-996,-276" />
 
 <item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-940,-276" rotation="0" hflip="-1" vflip="1" idLabPos="-53,-18" labelrot="0" valLabPos="16,0" valLabRot="45" Name="Q1" IsBus="false" />
 
@@ -26,7 +28,9 @@
 
 <item itemtype="Connector" uid="Connector-190" startpinid="Tunnel-4-pin" endpinid="BinCounter-166-Pin_clk" pointList="-1004,-284,-996,-284" />
 
-<item itemtype="Connector" uid="Connector-191" startpinid="Tunnel-3-pin" endpinid="BinCounter-166-Pin_rst" pointList="-1004,-276,-996,-276" />
+<item itemtype="Connector" uid="Connector-191" startpinid="Tunnel-3-pin" endpinid="Node-MR-0" pointList="-1004,-276,-996,-276" />
+<item itemtype="Connector" uid="Connector-Node-MR-1" startpinid="Node-MR-1" endpinid="BinCounter-166-Pin_rst" pointList="-996,-276,-996,-276" />
+<item itemtype="Connector" uid="Connector-Tunnel-MR" startpinid="Tunnel-MR-pin" endpinid="Node-MR-2" pointList="-1004,-268,-996,-268,-996,-276" />
 
 <item itemtype="Connector" uid="Connector-198" startpinid="Tunnel-5-pin" endpinid="BinCounter-166-out0" pointList="-940,-284,-948,-284" />
 

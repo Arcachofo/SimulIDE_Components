@@ -37,6 +37,8 @@
 <item itemtype="Tunnel" CircId="Fixed Volt.-37" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,-136" rotation="0" hflip="1" vflip="1" label="PackagePin1" idLabPos="-88.9578,-4.6023" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="Rst" IsBus="false" />
 
 <item itemtype="Tunnel" CircId="Fixed Volt.-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,-160" rotation="0" hflip="1" vflip="1" label="PackagePin2" idLabPos="-90.5986,-6.40876" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="Ck" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-C" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,-152" rotation="0" hflip="1" vflip="1" label="Tunnel-C" idLabPos="-90.5986,-6.40876" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="C" IsBus="false" />
+<item itemtype="Node" CircId="Node-C" mainComp="false" Pos="-316,-160" />
 
 
 <item itemtype="BinCounter" CircId="BinCounter-296" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,-196" rotation="0" hflip="1" vflip="1" label="BinCounter-296" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_ldp," Bits="4 _bits" Max_Value="15" Parallel_input="true" RCO="true" Bidir="false" Clock_Inverted="false" Reset_Inverted="true" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Use_Enable="true" Load_Trigger="Clock" Reset_Trigger="Clock" />
@@ -86,7 +88,9 @@
 
 
 
-<item itemtype="Connector" uid="Connector-CK" startpinid="Fixed Volt.-30-pin" endpinid="BinCounter-296-Pin_clk" pointList="-324,-160,-244,-160,-244,-156,-236,-156" />
+<item itemtype="Connector" uid="Connector-CK" startpinid="Fixed Volt.-30-pin" endpinid="Node-C-0" pointList="-324,-160,-316,-160" />
+<item itemtype="Connector" uid="Connector-Node-C-1" startpinid="Node-C-1" endpinid="BinCounter-296-Pin_clk" pointList="-316,-160,-244,-160,-244,-156,-236,-156" />
+<item itemtype="Connector" uid="Connector-Tunnel-C" startpinid="Tunnel-C-pin" endpinid="Node-C-2" pointList="-324,-152,-316,-152,-316,-160" />
 <item itemtype="Connector" uid="Connector-EN" startpinid="And Gate-100-out" endpinid="BinCounter-296-Pin_en" pointList="-316,-116,-252,-116,-252,-164,-236,-164" />
 <item itemtype="Connector" uid="Connector-LD" startpinid="Fixed Volt.-98-pin" endpinid="BinCounter-296-Pin_ldp" pointList="-324,-176,-260,-176,-260,-172,-236,-172" />
 <item itemtype="Connector" uid="Connector-RST" startpinid="Fixed Volt.-37-pin" endpinid="BinCounter-296-Pin_rst" pointList="-324,-136,-240,-136,-240,-148,-236,-148" />

@@ -27,6 +27,8 @@
 <item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-244" rotation="0" hflip="-1" vflip="1" label="!Q6" idLabPos="-39.3197,-6.45279" labelrot="0" valLabPos="16,0" valLabRot="45" Name="Q6" IsBus="false" />
 
 <item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-236" rotation="0" hflip="-1" vflip="1" label="!Q7" idLabPos="-43.1741,-5.40159" labelrot="0" valLabPos="16,0" valLabRot="45" Name="Q7" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-nQ7" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-228" rotation="0" hflip="-1" vflip="1" label="Tunnel-nQ7" idLabPos="-43.1741,-5.40159" labelrot="0" valLabPos="16,0" valLabRot="45" Name="!Q7" IsBus="false" />
+<item itemtype="Node" CircId="Node-nQ7" mainComp="false" Pos="-324,-236" />
 
 <item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-252" rotation="0" hflip="-1" vflip="1" label="!Q5" idLabPos="-42.4733,-6.75199" labelrot="0" valLabPos="16,0" valLabRot="45" Name="Q5" IsBus="false" />
 
@@ -52,7 +54,9 @@
 
 <item itemtype="Connector" uid="Connector-166" startpinid="Demux-152-out6" endpinid="Tunnel-6-pin" pointList="-324,-244,-316,-244" />
 
-<item itemtype="Connector" uid="Connector-167" startpinid="Demux-152-out7" endpinid="Tunnel-5-pin" pointList="-324,-236,-316,-236" />
+<item itemtype="Connector" uid="Connector-167" startpinid="Tunnel-5-pin" endpinid="Node-nQ7-0" pointList="-316,-236,-324,-236" />
+<item itemtype="Connector" uid="Connector-Node-nQ7-1" startpinid="Node-nQ7-1" endpinid="Demux-152-out7" pointList="-324,-236,-324,-236" />
+<item itemtype="Connector" uid="Connector-Tunnel-nQ7" startpinid="Tunnel-nQ7-pin" endpinid="Node-nQ7-2" pointList="-316,-228,-324,-228,-324,-236" />
 
 <item itemtype="Connector" uid="Connector-168" startpinid="Tunnel-10-pin" endpinid="Demux-152-in2" pointList="-388,-204,-356,-204,-356,-212" />
 

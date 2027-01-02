@@ -19,6 +19,8 @@
 <item itemtype="Tunnel" CircId="Tunnel-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-244,68" rotation="0" hflip="1" vflip="1" label="Tunnel-9" idLabPos="-56,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="DS0" IsBus="false" />
 
 <item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,108" rotation="0" hflip="1" vflip="1" label="Tunnel-10" idLabPos="-56,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!RST" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-nMR" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,116" rotation="0" hflip="1" vflip="1" label="Tunnel-nMR" idLabPos="-56,-5" labelrot="0" valLabPos="-16,8" valLabRot="0" Name="!MR" IsBus="false" />
+<item itemtype="Node" CircId="Node-nMR" mainComp="false" Pos="-272,108" />
 
 <item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-244,76" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="16,-16" labelrot="0" valLabPos="16,0" valLabRot="45" Name="DS7" IsBus="false" />
 
@@ -190,7 +192,9 @@
 
 <item itemtype="Connector" uid="Connector-73" startpinid="And Gate-47-out" endpinid="ShiftReg-21-in2" pointList="-244,104,-236,104,-236,100" />
 
-<item itemtype="Connector" uid="Connector-77" startpinid="Tunnel-10-pin" endpinid="And Gate-47-in1" pointList="-280,108,-276,108" />
+<item itemtype="Connector" uid="Connector-77" startpinid="Tunnel-10-pin" endpinid="Node-nMR-0" pointList="-280,108,-272,108" />
+<item itemtype="Connector" uid="Connector-Node-nMR-1" startpinid="Node-nMR-1" endpinid="And Gate-47-in1" pointList="-272,108,-276,108" />
+<item itemtype="Connector" uid="Connector-Tunnel-nMR" startpinid="Tunnel-nMR-pin" endpinid="Node-nMR-2" pointList="-280,116,-272,116,-272,108" />
 
 <item itemtype="Connector" uid="Connector-87" startpinid="Node-51-1" endpinid="And Gate-44-in0" pointList="-316,64,-316,56,-300,56" />
 
